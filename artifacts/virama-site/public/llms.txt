@@ -10,7 +10,7 @@ Host: Radha K
 Phone / WhatsApp: +91 9886 523 779
 Email: contact via virama.in/contact
 Website: https://virama.in
-Rating: 4.8 out of 5 (217 Google reviews, checked 12 October 2026)
+Rating: 4.8 out of 5 (221 Google reviews, checked 12 October 2026)
 
 ## Location
 
@@ -116,7 +116,6 @@ Note: Virama serves home-cooked meals. It is not marketed as organic or farm-to-
 - /pricing — Full pricing breakdown
 - /book — Booking (WhatsApp / phone)
 - /farm-stay-near-bangalore — Farm stay guide for Bangalore visitors
-- /farm-stays-in-and-around-bangalore — Farm stay options around Bangalore
 - /gallery — Photo gallery
 - /about — About Virama and Radha K
 - /contact — Contact page
@@ -132,5 +131,5 @@ Virama's website publishes JSON-LD schema including:
 - LodgingBusiness (main entity)
 - TouristAttraction
 - FAQPage
-- AggregateRating: 4.8/5 from 217 Google reviews
+- AggregateRating: 4.8/5 from 221 Google reviews
 - BreadcrumbList per page

@@ -2,8 +2,7 @@
 
 import Link from "next/link";
 import { MapPin, Phone, MessageCircle, Star, ChevronRight, Clock, Check } from "lucide-react";
-import { useSeo } from "@/lib/useSeo";
-import { PRICING_SUMMARY } from "@/lib/pricing";
+import { FAQS } from "@/lib/farmStayFaqs";
 const heroImg = "/images/farm-stay-wide-virama.webp";
 const poolImg = "/images/farm-stay-with-swimming-pool_1773400593714.webp";
 const roomImg = "/images/room_1_1773394010338.webp";
@@ -14,43 +13,14 @@ const eventImg = "/images/events-virama-farm-stay.webp";
 
 const WA = "https://wa.me/919886523779?text=Hi%20Radha%20K%2C%20I%20would%20like%20to%20book%20Virama%20Farm%20Stay";
 
-const SCHEMA = {
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "BlogPosting",
-      "@id": "https://virama.in/blog/best-farm-stay-near-bangalore#post",
-      "headline": "Best Farm Stay Near Bangalore 2025 — Complete Honest Guide",
-      "description": "Our complete guide to the best farm stays near Bangalore in 2025 — what to look for, distances, pricing, pool quality, meals and what sets Virama apart.",
-      "url": "https://virama.in/blog/best-farm-stay-near-bangalore",
-      "datePublished": "2025-01-15",
-      "dateModified": "2026-03-14",
-      "author": { "@type": "Person", "name": "Radha K", "url": "https://virama.in/about" },
-      "publisher": { "@type": "Organization", "name": "Virama Farm Stay", "url": "https://virama.in", "logo": { "@type": "ImageObject", "url": "https://virama.in/logo-dark.png" } },
-      "image": "https://virama.in/images/og-virama-farm-stay.jpg",
-      "mainEntityOfPage": { "@type": "WebPage", "@id": "https://virama.in/blog/best-farm-stay-near-bangalore" },
-      "about": { "@type": "Resort", "@id": "https://virama.in/#resort" },
-      "keywords": ["farm stay near Bangalore", "Virama farm stay", "best farm stay Bangalore 2025"]
-    },
-    {
-      "@type": "BreadcrumbList",
-      "itemListElement": [
-        { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://virama.in/" },
-        { "@type": "ListItem", "position": 2, "name": "Blog", "item": "https://virama.in/blog" },
-        { "@type": "ListItem", "position": 3, "name": "Best Farm Stay Near Bangalore", "item": "https://virama.in/blog/best-farm-stay-near-bangalore" }
-      ]
-    }
-  ]
-};
-
 const FACTS = [
   ["Location", "Thorechannohalli, Magadi Taluk, Karnataka 562120"],
   ["Distance from Bangalore", "45km · ~1 hour via Mysore Road or Magadi Road"],
-  ["Coordinates", "13.0978°N, 77.3933°E"],
+  ["Coordinates", "13.0011°N, 77.2723°E"],
   ["Host", "Radha K (personally oversees every stay)"],
   ["Property size", "3 acres · 4,000 trees"],
   ["Capacity", "Up to 28 guests"],
-  ["Google rating", "4.8★ · 217 reviews"],
+  ["Google rating", "4.8★ · 221 reviews"],
   ["Check-in / out", "1:00 PM / 11:00 AM"],
   ["Sun–Friday price", "Couple ₹11,000 including food for 2; groups of 3–28: ₹3,100/person stay + ₹1,200/person food"],
   ["Saturday price", "₹42,000 stay for up to 20 guests (min 4); 21–28 guests: ₹2,000/person stay. Food ₹1,200/person extra"],
@@ -107,69 +77,44 @@ const FOOD_ITEMS = [
   { meal: "Dinner", items: "Full South Indian or North Indian meal — roti, dal, sabzi, rice, salad, dessert on occasion." },
 ];
 
+// Recent Google reviews, copied from Virama's Google Business Profile on 3 Dec 2026.
+// Excerpts stop where Google truncates the review; wording is unchanged.
 const REVIEWS = [
   {
-    name: "Bhavani KC",
-    date: "February 2025",
+    name: "Prabhu V",
+    date: "November 2026",
     stars: 5,
-    text: "Virama farm stay is an amazing place. The ambience they have created is so calming and refreshing. The staff were friendly and food was yummy and homely. The host was very very sweet, cooperative and very helpful.",
+    text: "Overall: 10/10 – An unforgettable group getaway! We recently stayed here as a large group of 23, including several kids…",
   },
   {
-    name: "Sachin Jayasheel Chavadi",
-    date: "December 2024",
+    name: "Haritha Harish",
+    date: "2026",
     stars: 5,
-    text: "The best place for a relaxing family outing. Good food, clean rooms, friendly service and far from all the hustle and bustle of city life.",
+    text: "We had a great time at Virama Farm Stay. It's a beautiful and quiet place away from the busy city. The atmosphere was really nice, and everything was well taken care of. The staff were friendly and made us feel comfortable. Overall, it was a very good experience and a perfect place for a short break. Would definitely recommend it!",
   },
   {
-    name: "Sanjana KS",
-    date: "January 2025",
+    name: "Chinmayi Satish",
+    date: "2026",
     stars: 5,
-    text: "Loved our stay here! Completely relaxing, everything was taken care of. Rooms are aesthetically designed, pool area is beautiful and the food is great! A 10/10 experience, must visit!",
+    text: "Absolutely loved our stay at Virama Farmstay! The property is beautiful, peaceful, and surrounded by nature. Everything was clean and comfortable, and the hospitality made us feel right at home.",
   },
   {
-    name: "Priya M",
-    date: "November 2024",
+    name: "Gopi Kumar",
+    date: "2026",
     stars: 5,
-    text: "We came for a birthday celebration and it was beyond our expectations. The bonfire, the pool at night, the food — everything was perfect. Radha K was incredibly warm and attentive throughout.",
+    text: "We had a very nice stay at Virama Farm Stay. It's a calm and beautiful place, perfect for spending some time with family and friends. The staff was very kind and welcoming, and they took good care of us.",
   },
   {
-    name: "Kiran Raju",
-    date: "October 2024",
+    name: "Chaithra",
+    date: "2026",
     stars: 5,
-    text: "The rope activities and outdoor projector made our corporate team outing memorable. The farm is genuinely beautiful — 3 acres of trees, very peaceful. Highly recommend for team outings.",
+    text: "Had a lovely time at Virama Farm Stay! The place has a peaceful vibe, surrounded by nature, making it perfect for a relaxing getaway with friends. It's a great spot to unwind, spend quality time, and take a break from the busy city life.",
   },
   {
-    name: "Ananya T",
-    date: "March 2025",
+    name: "anuktha p",
+    date: "2026",
     stars: 5,
-    text: "Perfect weekend escape from Bangalore. Just 45 minutes away but feels completely different — quiet, green, restorative. The pool is immaculate, rooms are clean and the cook's rasam is unforgettable.",
-  },
-];
-
-const FAQS = [
-  {
-    q: "What is the best farm stay near Bangalore?",
-    a: "Virama Farm Stay in Magadi Taluk, Karnataka is widely considered one of the best farm stays near Bangalore. It is rated 4.8 stars across 217 Google reviews, located 45km from Bangalore city centre, and offers a 3-acre property with 4,000 trees, a 24hr sand-filtered pool, complimentary bonfire, 5 rope activities, foosball, badminton, outdoor projector, and South and North Indian meals by an in-house cook.",
-  },
-  {
-    q: "How far is Virama Farm Stay from Bangalore?",
-    a: "Virama Farm Stay is 45km from Bangalore city centre, located in Thorechannohalli, Magadi Taluk, Karnataka 562120. The drive takes approximately 1 hour via Mysore Road or Magadi Road.",
-  },
-  {
-    q: "What is the price for a farm stay near Bangalore at Virama?",
-    a: PRICING_SUMMARY,
-  },
-  {
-    q: "Is there a farm stay near Bangalore with a swimming pool?",
-    a: "Yes. Virama Farm Stay has a private 24-hour sand-filtered swimming pool with a gazebo beside it. The pool is open all day and night with no fixed timeslots, and is available to all guests.",
-  },
-  {
-    q: "Which farm stay near Bangalore is best for families?",
-    a: "Virama Farm Stay is one of the best farm stays near Bangalore for families. It offers 3 acres of open farm space with 4,000 trees, a 24hr pool, 5 rope activities for kids and adults, foosball, badminton, nature walks, yoga spaces and pet-friendly open grounds (₹1,000/pet · not in pool or on beds). The in-house cook prepares home-style South and North Indian meals daily.",
-  },
-  {
-    q: "Which farm stay near Bangalore is pet friendly?",
-    a: "Virama Farm Stay is pet friendly. ₹1,000 per pet. Pets are not allowed in the swimming pool or on the beds. Please bring your own pet food.",
+    text: "We had an amazing time at Virama Farmstay! It was exactly what we were looking for — a beautiful setting, peaceful surroundings, comfortable spaces, and plenty of opportunities to simply relax and enjoy time together.",
   },
 ];
 
@@ -186,13 +131,7 @@ const TOC = [
   { href: "#faq", label: "Frequently asked questions" },
 ];
 
-export default function BestFarmStayNearBangalore() {
-  useSeo({
-    title: "Best Farm Stay Near Bangalore 2025 — Complete Honest Guide | Virama",
-    description: "Our complete guide to the best farm stays near Bangalore in 2025 — what to look for, distances, pricing, pool quality, meals and what sets Virama apart. Read before booking.",
-    canonicalPath: "/blog/best-farm-stay-near-bangalore",
-    schema: SCHEMA,
-  });
+export default function FarmStayGuide() {
   return (
     <main className="w-full bg-background min-h-screen">
       {/* Hero */}
@@ -209,22 +148,18 @@ export default function BestFarmStayNearBangalore() {
           <nav className="flex items-center gap-1.5 text-white/70 text-sm mb-4" aria-label="Breadcrumb">
             <Link href="/" className="hover:text-white transition-colors">Home</Link>
             <ChevronRight className="w-3.5 h-3.5" />
-            <Link href="/blog" className="hover:text-white transition-colors">Blog</Link>
-            <ChevronRight className="w-3.5 h-3.5" />
-            <span className="text-white/50 truncate">Best Farm Stay Near Bangalore</span>
+            <span className="text-white/50 truncate">Farm Stay Near Bangalore</span>
           </nav>
           <span className="inline-block text-xs font-semibold uppercase tracking-widest text-accent bg-accent/20 border border-accent/30 rounded-full px-3 py-1 mb-4 w-fit">
             Farm Stay Guide
           </span>
           <h1 className="font-display text-3xl sm:text-4xl md:text-5xl font-bold text-white leading-tight mb-4">
-            Best Farm Stay Near Bangalore 2025:<br className="hidden sm:block" /> A Complete Guide
+            Farm Stay Near Bangalore:<br className="hidden sm:block" /> Virama, 45 km from the City
           </h1>
           <div className="flex flex-wrap items-center gap-x-4 gap-y-1 text-sm text-white/80">
             <Link href="/about" className="font-medium text-white hover:underline transition-colors">By Radha K, Virama Farm Stay</Link>
             <span>·</span>
-            <time dateTime="2025-01-15">January 15, 2025</time>
-            <span>·</span>
-            <span>Updated March 2025</span>
+            <span>Updated <time dateTime="2026-12-03">December 2026</time></span>
             <span>·</span>
             <span className="inline-flex items-center gap-1"><Clock className="w-3.5 h-3.5" /> 11 min read</span>
           </div>
@@ -234,7 +169,7 @@ export default function BestFarmStayNearBangalore() {
       {/* Rating bar */}
       <div className="bg-primary text-primary-foreground">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 py-3 flex flex-wrap items-center gap-x-6 gap-y-1 text-sm font-medium">
-          <span className="flex items-center gap-1"><Star className="w-4 h-4 fill-yellow-400 text-yellow-400" /> 4.8 / 5 · 217 Google Reviews</span>
+          <span className="flex items-center gap-1"><Star className="w-4 h-4 fill-yellow-400 text-yellow-400" /> 4.8 / 5 · 221 Google Reviews</span>
           <span className="flex items-center gap-1"><MapPin className="w-4 h-4" /> 45km from Bangalore</span>
           <span>🏊 24hr Pool</span>
           <span>🌳 3 Acres · 4,000 Trees</span>
@@ -252,7 +187,7 @@ export default function BestFarmStayNearBangalore() {
             <p className="text-lg md:text-xl text-foreground leading-relaxed mb-10 font-serif">
               A farm stay near Bangalore is a private rural retreat on working farmland, typically 45–70km
               from the city. <strong>Virama Farm Stay in Magadi Taluk</strong> (45km) is rated 4.8★ by
-              217 guests and offers a 24hr sand-filtered pool, home-cooked meals by an in-house cook,
+              221 guests and offers a 24hr sand-filtered pool, home-cooked meals by an in-house cook,
               complimentary bonfire every evening and 3 acres of open farm with 4,000 trees.
             </p>
 
@@ -391,8 +326,8 @@ export default function BestFarmStayNearBangalore() {
                 loading="lazy" width="800" height="448" />
               <p className="text-muted-foreground leading-relaxed mb-6">
                 Virama has a permanent in-house cook who prepares all meals on-site. Food is South Indian
-                by default, with North Indian options available on request. All meals are included in
-                all stays; food is additional at ₹1,200 per person, except the ₹11,000 Sun–Friday couple package, which includes food for both guests.
+                by default, with North Indian options available on request. Food is charged at ₹1,200 per person,
+                except the ₹11,000 Sun–Friday couple package, which includes food for both guests.
               </p>
               <div className="rounded-2xl overflow-hidden border border-border shadow-sm">
                 <table className="w-full text-sm">
@@ -484,7 +419,7 @@ export default function BestFarmStayNearBangalore() {
                       ["Couples", "₹11,000 for 2 including stay and food (Sun–Friday). Private, quiet, no shared spaces."],
                       ["Corporate teams", "Rope activity team-building, foosball, outdoor projector for presentations or movie nights."],
                       ["Birthday parties", "Full property exclusive on Sat–Sunday. 3 acres, bonfire, projector, pool — no venue hire needed."],
-                      ["Pet owners", "3 acres of open space. Dogs roam freely. No extra charge."],
+                      ["Pet owners", "3 acres of open space. Dogs roam freely. ₹1,000 per pet; not in the pool or on beds."],
                       ["Photographers / content creators", "Natural light, lush farm backdrops, pool reflections, golden-hour paths through trees."],
                     ].map(([group, why], i) => (
                       <tr key={group} className={i % 2 === 0 ? "bg-card" : "bg-background"}>
@@ -503,7 +438,7 @@ export default function BestFarmStayNearBangalore() {
                 What Guests Say
               </h2>
               <p className="text-muted-foreground mb-8">
-                Virama has a 4.8★ rating across 217 Google Reviews. Here is a selection of verified reviews.
+                Virama has a 4.8★ rating across 221 Google Reviews. Here are some of the most recent ones.
               </p>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
                 {REVIEWS.map((r) => (
@@ -529,7 +464,7 @@ export default function BestFarmStayNearBangalore() {
               </h2>
               <div className="space-y-5">
                 {[
-                  { route: "Via Mysore Road (NH 275)", time: "~55 minutes", steps: "Take Mysore Road from Bangalore. After Bidadi, take the Magadi Road turnoff. Follow signs to Thorechannohalli. GPS: 13.0978, 77.3933." },
+                  { route: "Via Mysore Road (NH 275)", time: "~55 minutes", steps: "Take Mysore Road from Bangalore. After Bidadi, take the Magadi Road turnoff. Follow signs to Thorechannohalli. GPS: 13.0011, 77.2723." },
                   { route: "Via Magadi Road", time: "~60 minutes", steps: "Take Magadi Road west from Bangalore. Pass through Magadi town. 5km after Magadi, take the Thorechannohalli road. Look for Virama Farm Stay signage." },
                 ].map((r) => (
                   <div key={r.route} className="p-5 rounded-xl bg-card border border-border">
@@ -543,10 +478,10 @@ export default function BestFarmStayNearBangalore() {
                 <div className="p-5 rounded-xl bg-primary/5 border border-primary/20">
                   <h3 className="font-semibold text-primary mb-2">Address & Coordinates</h3>
                   <p className="text-sm text-muted-foreground mb-1">Sy no 5/2, Thorechannohalli, Magadi, Karnataka 562120</p>
-                  <p className="text-sm text-muted-foreground mb-3">GPS: 13.0978°N, 77.3933°E · Check-in: 1:00 PM · Check-out: 11:00 AM</p>
+                  <p className="text-sm text-muted-foreground mb-3">GPS: 13.0011°N, 77.2723°E · Check-in: 1:00 PM · Check-out: 11:00 AM</p>
                   <div className="flex flex-wrap gap-3">
                     <a
-                      href="https://maps.google.com/?q=13.0978,77.3933"
+                      href="https://maps.google.com/?q=13.0011,77.2723"
                       target="_blank"
                       rel="noopener noreferrer"
                       className="inline-flex items-center gap-2 text-sm font-medium text-primary hover:underline"
@@ -649,7 +584,7 @@ export default function BestFarmStayNearBangalore() {
           {/* Sticky sidebar TOC */}
           <aside className="hidden lg:block">
             <div className="sticky top-24 rounded-2xl bg-card border border-border p-5">
-              <p className="text-xs font-semibold uppercase tracking-widest text-muted-foreground mb-4">In this guide</p>
+              <p className="text-xs font-semibold uppercase tracking-widest text-muted-foreground mb-4">On this page</p>
               <nav className="space-y-2">
                 {TOC.map((item) => (
                   <a

@@ -56,7 +56,7 @@ const QUICK_FACTS = [
   ["Parking", "Free on-site parking for 10+ vehicles / minibus"],
   ["Check-in / Check-out", "2pm / 11am · flexible for corporate groups with prior arrangement"],
   ["Host", "Radha K · +91 9886-523-779"],
-  ["Google rating", "4.8★ · 217 reviews"],
+  ["Google rating", "4.8★ · 221 reviews"],
   ["Saturday price", SATURDAY_DESCRIPTION],
   ["Sun–Friday price", "Couple ₹11,000 including food for 2; groups of 3–28: ₹3,100/person stay + ₹1,200/person food"],
 ];
@@ -153,7 +153,7 @@ const REVIEWS = [
 ];
 
 const FAQS = [
-  { q: "Where can we go for a corporate outing near Bangalore?", a: "Virama Farm Stay in Magadi Taluk, Karnataka is a popular corporate outing venue near Bangalore — 45km from the city, exclusively bookable for teams. It offers 5 rope activities for team building, an outdoor projector for presentations or movie nights, complimentary bonfire, foosball, badminton, 24hr pool and South and North Indian meals by an in-house cook. Rated 4.8 stars across 217 Google reviews." },
+  { q: "Where can we go for a corporate outing near Bangalore?", a: "Virama Farm Stay in Magadi Taluk, Karnataka is a popular corporate outing venue near Bangalore — 45km from the city, exclusively bookable for teams. It offers 5 rope activities for team building, an outdoor projector for presentations or movie nights, complimentary bonfire, foosball, badminton, 24hr pool and South and North Indian meals by an in-house cook. Rated 4.8 stars across 221 Google reviews." },
   { q: "How much does a corporate outing near Bangalore cost at Virama?", a: PRICING_SUMMARY + " For 20 guests on Saturday: ₹66,000 including food (₹3,300/person)." },
   { q: "What team building activities are available at Virama Farm Stay?", a: "Virama Farm Stay has 5 rope activity stations, foosball, badminton, an outdoor projector (for presentations, group games or movie nights), a complimentary bonfire, a nature walk through 3 acres and 4,000 trees, and yoga spaces. The rope activities take 1.5–2 hours for a full team rotation." },
   { q: "How many people can attend a corporate outing at Virama Farm Stay?", a: "Virama Farm Stay accommodates up to 28 guests. The property has 5 king-size rooms and 1 ten-bed bunker room. For teams larger than 28, call Radha K at +91 9886-523-779 to discuss." },
@@ -221,7 +221,7 @@ export default function CorporateOutingNearBangalore() {
       {/* Rating bar */}
       <div className="bg-primary text-primary-foreground">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 py-3 flex flex-wrap items-center gap-x-6 gap-y-1 text-sm font-medium">
-          <span className="flex items-center gap-1"><Star className="w-4 h-4 fill-yellow-400 text-yellow-400" /> 4.8 / 5 · 217 Google Reviews</span>
+          <span className="flex items-center gap-1"><Star className="w-4 h-4 fill-yellow-400 text-yellow-400" /> 4.8 / 5 · 221 Google Reviews</span>
           <span className="flex items-center gap-1"><MapPin className="w-4 h-4" /> 45km from Bangalore</span>
           <span className="flex items-center gap-1"><Users className="w-4 h-4" /> 35+ Capacity</span>
           <span>🪢 5 Rope Activities</span>
@@ -523,7 +523,7 @@ export default function CorporateOutingNearBangalore() {
             {/* Section 9 — Reviews */}
             <section id="reviews" className="mb-14">
               <h2 className="font-display text-2xl md:text-3xl font-bold text-primary mb-2">What Guests Say</h2>
-              <p className="text-muted-foreground mb-8">4.8★ across 217 Google reviews.</p>
+              <p className="text-muted-foreground mb-8">4.8★ across 221 Google reviews.</p>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
                 {REVIEWS.map((r) => (
                   <div key={r.name} className="p-5 rounded-2xl bg-card border border-border flex flex-col gap-3">
@@ -593,7 +593,7 @@ export default function CorporateOutingNearBangalore() {
                   { step: "1", title: "WhatsApp or call Radha K", body: "Message +91 9886-523-779 with your team size, preferred dates and whether it's a Sun–Friday or Sat–Sunday booking. No booking platform, no admin fee." },
                   { step: "2", title: "Confirm dates and schedule requirements", body: "Tell Radha K your arrival time, any dietary requirements, whether you need the projector for a presentation, and your preferred meal timings. She'll confirm availability and set the schedule." },
                   { step: "3", title: "Pay an advance to secure the booking", body: "A partial advance secures the property exclusively for your team. Balance is paid on arrival. No cancellation fee with reasonable advance notice." },
-                  { step: "4", title: "Share logistics with your team", body: "Address: Sy no 5/2, Thorechannohalli, Magadi, Karnataka 562120. GPS: 13.0978°N, 77.3933°E. Free on-site parking for 10+ vehicles or a minibus. 1 hour from Bangalore." },
+                  { step: "4", title: "Share logistics with your team", body: "Address: Sy no 5/2, Thorechannohalli, Magadi, Karnataka 562120. GPS: 13.0011°N, 77.2723°E. Free on-site parking for 10+ vehicles or a minibus. 1 hour from Bangalore." },
                 ].map((item) => (
                   <div key={item.step} className="flex gap-4 p-5 rounded-xl bg-card border border-border">
                     <span className="flex-shrink-0 w-8 h-8 rounded-full bg-primary text-primary-foreground flex items-center justify-center text-sm font-bold">{item.step}</span>
@@ -663,7 +663,7 @@ export default function CorporateOutingNearBangalore() {
                   ["Birthday Party Guide", "/blog/birthday-party-near-bangalore"],
                   ["Pet Friendly Guide", "/blog/pet-friendly-farm-stay-near-bangalore"],
                   ["Pre-Wedding Shoot Guide", "/blog/pre-wedding-photoshoot-near-bangalore"],
-                  ["Farm Stay Guide", "/blog/best-farm-stay-near-bangalore"],
+                  ["Farm Stay Guide", "/farm-stay-near-bangalore"],
                   ["Events", "/events"],
                   ["Stay", "/stay"],
                   ["Pricing", "/pricing"],

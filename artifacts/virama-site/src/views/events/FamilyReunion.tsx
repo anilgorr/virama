@@ -275,7 +275,7 @@ export default function FamilyReunion() {
             <div>
               <p className="font-semibold text-primary mb-1">Virama Farm Stay — 45km from Bangalore</p>
               <p className="text-muted-foreground text-sm">Sy no 5/2, Thorechannohalli, Magadi, Karnataka 562120</p>
-              <p className="text-muted-foreground text-sm mt-1">GPS: 13.0978, 77.3933 · Paved road, accessible by car. Bangalore pick-up coordination available on request.</p>
+              <p className="text-muted-foreground text-sm mt-1">GPS: 13.0011, 77.2723 · Paved road, accessible by car. Bangalore pick-up coordination available on request.</p>
             </div>
           </div>
         </FadeIn>

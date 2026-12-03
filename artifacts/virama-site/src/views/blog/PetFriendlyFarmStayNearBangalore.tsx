@@ -51,7 +51,7 @@ const QUICK_FACTS = [
   ["Indoor access", "Dogs allowed in outdoor areas of rooms"],
   ["Pool access for dogs", "Pool is for human guests — dogs have the farm"],
   ["Host", "Radha K — personally welcomes pets at every stay"],
-  ["Google rating", "4.8★ · 217 reviews"],
+  ["Google rating", "4.8★ · 221 reviews"],
   ["Saturday price", "₹42,000 stay for up to 20 guests (min 4); 21–28 guests: ₹2,000/person stay. Food ₹1,200/person extra"],
   ["Sun–Friday price", "Couple ₹11,000 including food for 2; groups of 3–28: ₹3,100/person stay + ₹1,200/person food"],
   ["Direct booking", "+91 9886-523-779 · WhatsApp Radha K"],
@@ -103,7 +103,7 @@ const REVIEWS = [
 ];
 
 const FAQS = [
-  { q: "Is there a pet friendly farm stay near Bangalore?", a: "Yes. Virama Farm Stay in Magadi Taluk, Karnataka is a pet friendly farm stay located 45km from Bangalore. ₹1,000 per pet. Pets are not allowed in the swimming pool or on the beds. Please bring your own pet food. Rated 4.8 stars across 217 Google reviews." },
+  { q: "Is there a pet friendly farm stay near Bangalore?", a: "Yes. Virama Farm Stay in Magadi Taluk, Karnataka is a pet friendly farm stay located 45km from Bangalore. ₹1,000 per pet. Pets are not allowed in the swimming pool or on the beds. Please bring your own pet food. Rated 4.8 stars across 221 Google reviews." },
   { q: "Is Virama Farm Stay dog friendly?", a: "Yes. ₹1,000 per pet. Pets are not allowed in the swimming pool or on the beds. Please bring your own pet food." },
   { q: "What is the pet policy at Virama Farm Stay?", a: "₹1,000 per pet. Pets are not allowed in the swimming pool or on the beds. Please bring your own pet food." },
   { q: "How much space is available for dogs at Virama Farm Stay?", a: "3 acres of open farm space with 4,000 trees — Areca Nut rows, Melia Dubia canopy, Mahogany grove, Teak, Lemon and fruit plants. This is genuine open farm land, not a small garden or a designated pet corner." },
@@ -171,7 +171,7 @@ export default function PetFriendlyFarmStayNearBangalore() {
       {/* Rating bar */}
       <div className="bg-primary text-primary-foreground">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 py-3 flex flex-wrap items-center gap-x-6 gap-y-1 text-sm font-medium">
-          <span className="flex items-center gap-1"><Star className="w-4 h-4 fill-yellow-400 text-yellow-400" /> 4.8 / 5 · 217 Google Reviews</span>
+          <span className="flex items-center gap-1"><Star className="w-4 h-4 fill-yellow-400 text-yellow-400" /> 4.8 / 5 · 221 Google Reviews</span>
           <span className="flex items-center gap-1"><MapPin className="w-4 h-4" /> 45km from Bangalore</span>
           <span>🐾 Dogs Welcome · ₹1,000/pet</span>
           <span>🌳 3 Acres · 4,000 Trees</span>
@@ -190,7 +190,7 @@ export default function PetFriendlyFarmStayNearBangalore() {
                 A pet-friendly farm stay near Bangalore gives dogs 3 acres of open farmland to run freely —
                 not a leash-only corner. <strong>Virama Farm Stay in Magadi Taluk</strong> (45km) welcomes
                 dogs at ₹1,000 per pet. Pets are not allowed in the swimming pool or on the beds.
-                Please bring your own pet food. Rated 4.8★ by 217 guests.
+                Please bring your own pet food. Rated 4.8★ by 221 guests.
               </p>
               <p className="text-lg md:text-xl text-foreground leading-relaxed mb-4 font-serif">
                 What dog owners actually want is a property where the dog is a welcome guest — not a liability
@@ -487,7 +487,7 @@ export default function PetFriendlyFarmStayNearBangalore() {
                   { step: "1", title: "WhatsApp Radha K", body: "Message +91 9886-523-779 with your preferred dates and a note about your dog (breed, size, temperament). No booking platform, no fees." },
                   { step: "2", title: "Confirm group size and dates", body: "Radha K will confirm availability and room allocation. Weekend bookings fill up early — book at least 2 weeks in advance for Sat–Sun stays." },
                   { step: "3", title: "Pay a partial advance", body: "A partial advance secures the booking. Balance is paid at check-in. No cancellation fee for reasonable advance notice." },
-                  { step: "4", title: "Share directions with your group", body: "Sy no 5/2, Thorechannohalli, Magadi, Karnataka 562120. GPS: 13.0978°N, 77.3933°E. Free on-site parking for 10+ vehicles." },
+                  { step: "4", title: "Share directions with your group", body: "Sy no 5/2, Thorechannohalli, Magadi, Karnataka 562120. GPS: 13.0011°N, 77.2723°E. Free on-site parking for 10+ vehicles." },
                 ].map((item) => (
                   <div key={item.step} className="flex gap-4 p-5 rounded-xl bg-card border border-border">
                     <span className="flex-shrink-0 w-8 h-8 rounded-full bg-primary text-primary-foreground flex items-center justify-center text-sm font-bold">{item.step}</span>
@@ -523,7 +523,7 @@ export default function PetFriendlyFarmStayNearBangalore() {
               <h2 className="font-display text-2xl md:text-3xl font-bold text-primary mb-2">
                 What Guests (and Their Dogs) Say
               </h2>
-              <p className="text-muted-foreground mb-8">4.8★ across 217 Google reviews.</p>
+              <p className="text-muted-foreground mb-8">4.8★ across 221 Google reviews.</p>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
                 {REVIEWS.map((r) => (
                   <div key={r.name} className="p-5 rounded-2xl bg-card border border-border flex flex-col gap-3">
@@ -575,7 +575,7 @@ export default function PetFriendlyFarmStayNearBangalore() {
               <p className="text-xs uppercase tracking-widest text-muted-foreground font-semibold mb-4">Explore Virama</p>
               <div className="flex flex-wrap gap-2">
                 {[
-                  ["Farm Stay Guide", "/blog/best-farm-stay-near-bangalore"],
+                  ["Farm Stay Guide", "/farm-stay-near-bangalore"],
                   ["Birthday Party Guide", "/blog/birthday-party-near-bangalore"],
                   ["Pre-Wedding Shoot Guide", "/blog/pre-wedding-photoshoot-near-bangalore"],
                   ["Weekend Getaway Guide", "/blog/weekend-getaway-from-bangalore"],

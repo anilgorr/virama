@@ -54,7 +54,7 @@ const QUICK_FACTS = [
   ["Food (extra)", "₹1,200/person · all meals; already included for 2 in the Sun–Friday couple package"],
   ["Photographer-friendly", "No restrictions on equipment, lighting rigs or drone (check local regs)"],
   ["Host", "Radha K · +91 9886-523-779"],
-  ["Google rating", "4.8★ · 217 reviews"],
+  ["Google rating", "4.8★ · 221 reviews"],
   ["Direct booking", "WhatsApp or call Radha K — no platform fees"],
 ];
 
@@ -228,7 +228,7 @@ export default function PreWeddingPhotoshootNearBangalore() {
       {/* Rating bar */}
       <div className="bg-primary text-primary-foreground">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 py-3 flex flex-wrap items-center gap-x-6 gap-y-1 text-sm font-medium">
-          <span className="flex items-center gap-1"><Star className="w-4 h-4 fill-yellow-400 text-yellow-400" /> 4.8 / 5 · 217 Google Reviews</span>
+          <span className="flex items-center gap-1"><Star className="w-4 h-4 fill-yellow-400 text-yellow-400" /> 4.8 / 5 · 221 Google Reviews</span>
           <span className="flex items-center gap-1"><MapPin className="w-4 h-4" /> 45km from Bangalore</span>
           <span className="flex items-center gap-1"><Camera className="w-4 h-4" /> 6 Shooting Backdrops</span>
           <span>🌅 Morning + Golden Hour Windows</span>
@@ -542,7 +542,7 @@ export default function PreWeddingPhotoshootNearBangalore() {
             {/* Reviews */}
             <section id="reviews" className="mb-14">
               <h2 className="font-display text-2xl md:text-3xl font-bold text-primary mb-2">What Guests Say</h2>
-              <p className="text-muted-foreground mb-8">4.8★ across 217 Google reviews.</p>
+              <p className="text-muted-foreground mb-8">4.8★ across 221 Google reviews.</p>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
                 {REVIEWS.map((r) => (
                   <div key={r.name} className="p-5 rounded-2xl bg-card border border-border flex flex-col gap-3">
@@ -595,7 +595,7 @@ export default function PreWeddingPhotoshootNearBangalore() {
               <div className="flex flex-wrap gap-2">
                 {[
                   ["Photoshoots", "/photoshoots"],
-                  ["Farm Stay Guide", "/blog/best-farm-stay-near-bangalore"],
+                  ["Farm Stay Guide", "/farm-stay-near-bangalore"],
                   ["Birthday Party Guide", "/blog/birthday-party-near-bangalore"],
                   ["Pet Friendly Guide", "/blog/pet-friendly-farm-stay-near-bangalore"],
                   ["Weekend Getaway Guide", "/blog/weekend-getaway-from-bangalore"],

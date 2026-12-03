@@ -260,7 +260,7 @@ export default function BirthdayParty() {
             <div>
               <p className="font-semibold text-primary mb-1">Virama Farm Stay — 45km from Bangalore</p>
               <p className="text-muted-foreground text-sm">Sy no 5/2, Thorechannohalli, Magadi, Karnataka 562120</p>
-              <p className="text-muted-foreground text-sm mt-1">GPS: 13.0978, 77.3933 · On a paved road, accessible by car in under 1.5 hours</p>
+              <p className="text-muted-foreground text-sm mt-1">GPS: 13.0011, 77.2723 · On a paved road, accessible by car in under 1.5 hours</p>
             </div>
           </div>
         </FadeIn>

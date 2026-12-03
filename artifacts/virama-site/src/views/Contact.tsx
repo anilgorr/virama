@@ -71,7 +71,7 @@ export default function Contact() {
                 Magadi, Karnataka 562120
               </p>
               <a 
-                href="https://maps.google.com/?q=13.0978,77.3933" 
+                href="https://maps.google.com/?q=13.0011, 77.2723" 
                 target="_blank" 
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 text-accent font-bold hover:text-white transition-colors"
