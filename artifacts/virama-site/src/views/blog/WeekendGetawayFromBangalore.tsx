@@ -52,7 +52,7 @@ const QUICK_FACTS = [
   ["Food", FOOD_POLICY],
   ["Rooms", "Ground: 2 AC king rooms · 1st floor: 3 king rooms + 1 bunker room (2 baths) + balcony"],
   ["Capacity", "Up to 28 guests"],
-  ["Check-in / Check-out", "Check-in: 2pm · Check-out: 11am (1 night 2 day stay)"],
+  ["Check-in / Check-out", "Check-in: 1pm · Check-out: 11am (1 night 2 day stay)"],
   ["Pets", "₹1,000/pet · not in pool or on beds"],
   ["Google rating", "4.8★ · 221 reviews"],
   ["Host", "Radha K · +91 9886-523-779"],
@@ -91,7 +91,7 @@ const ACTIVITIES = [
 ];
 
 const FOOD_DETAILS = [
-  { meal: "Day 1 · Lunch", desc: "Optional. Confirm with Radha K when booking if arriving before 2pm." },
+  { meal: "Day 1 · Lunch", desc: "Optional. Confirm with Radha K when booking if arriving before 1pm." },
   { meal: "Day 1 · Evening snacks", desc: "Light snacks or tea served while rope activities and pool time wind down." },
   { meal: "Day 1 · Dinner", desc: "Full South and North Indian dinner by the in-house cook. Served hot, family-style. Menu confirmed with Radha K based on group preferences and dietary needs." },
   { meal: "Day 2 · Breakfast", desc: "Full breakfast before check-out. Typically South Indian — idli, dosa, upma — with tea and coffee." },
@@ -128,7 +128,7 @@ const FAQS = [
   { q: "What are the best weekend getaways from Bangalore?", a: "For a private, nature-focused weekend getaway from Bangalore within 50km, Virama Farm Stay in Magadi Taluk is one of the most highly rated options — 4.8 stars across 221 Google reviews. It offers 3 acres of open farm, a 24hr sand-filtered pool, complimentary bonfire, 5 rope activities, foosball, badminton, outdoor projector and South and North Indian meals. For longer getaways: Coorg (250km), Kabini (220km), Chikmagalur (240km)." },
   { q: "How far is Virama Farm Stay from Bangalore for a weekend trip?", a: "Virama Farm Stay is 45km from Bangalore city centre — approximately 1 hour via Mysore Road or Magadi Road. It is one of the closest private farm stays with a full pool, bonfire, activities and home-cooked meals within Karnataka." },
   { q: "What is the cost of a weekend getaway from Bangalore at Virama?", a: PRICING_SUMMARY + " For 20 guests on Saturday: ₹66,000 including food (₹3,300/person)." },
-  { q: "What is the ideal weekend getaway itinerary from Bangalore at Virama?", a: "Day 1: Arrive by 2pm, explore the farm, rope activities at 4pm, pool at 5:30pm, bonfire at 7:30pm, dinner, late-night swim. Day 2: Nature walk at 6:30am, yoga, breakfast, final swim, check-out by 11am. The full itinerary is in the guide above." },
+  { q: "What is the ideal weekend getaway itinerary from Bangalore at Virama?", a: "Day 1: Arrive by 1pm, explore the farm, rope activities at 4pm, pool at 5:30pm, bonfire at 7:30pm, dinner, late-night swim. Day 2: Nature walk at 6:30am, yoga, breakfast, final swim, check-out by 11am. The full itinerary is in the guide above." },
   { q: "Is Virama a good weekend getaway for couples?", a: COUPLE_DESCRIPTION + " Amenities include a private 24hr pool, complimentary bonfire, outdoor projector, nature walk through 3 acres and 4,000 trees, and AC rooms with hot water." },
   { q: "What should I pack for a weekend getaway from Bangalore to Virama?", a: "Comfortable clothing for outdoor activities, swimwear for the pool, sunscreen and a hat for daytime, a light jacket for evenings (Karnataka farm nights can be cool), and cash for balance payment on arrival. All meals are provided. If bringing a dog, pack dog food, bowl, leash and poop bags." },
 ];
@@ -588,7 +588,7 @@ export default function WeekendGetawayFromBangalore() {
                   { step: "1", title: "WhatsApp Radha K", body: "Message +91 9886-523-779 with your preferred dates, group size and whether it's a Sun–Friday or Sat–Sunday booking. No booking platform, no fees." },
                   { step: "2", title: "Confirm availability", body: "Radha K confirms dates. Weekend bookings (Sat–Sun) fill 2–3 weeks in advance. Book early." },
                   { step: "3", title: "Pay a partial advance", body: "A partial advance secures the booking. Balance at check-in. No cancellation fee with reasonable advance notice." },
-                  { step: "4", title: "Get directions and arrive", body: "Sy no 5/2, Thorechannohalli, Magadi, Karnataka 562120. GPS: 13.0011°N, 77.2723°E. Free on-site parking. Check-in from 2pm." },
+                  { step: "4", title: "Get directions and arrive", body: "Sy no 5/2, Thorechannohalli, Magadi, Karnataka 562120. GPS: 13.0011°N, 77.2723°E. Free on-site parking. Check-in from 1pm." },
                 ].map((item) => (
                   <div key={item.step} className="flex gap-4 p-5 rounded-xl bg-card border border-border">
                     <span className="flex-shrink-0 w-8 h-8 rounded-full bg-primary text-primary-foreground flex items-center justify-center text-sm font-bold">{item.step}</span>

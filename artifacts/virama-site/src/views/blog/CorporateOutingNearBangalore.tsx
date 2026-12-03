@@ -54,7 +54,7 @@ const QUICK_FACTS = [
   ["Food", FOOD_POLICY],
   ["Rooms", "6 rooms total: 2 AC king + 3 king + 1 bunker room (10 beds) + balcony"],
   ["Parking", "Free on-site parking for 10+ vehicles / minibus"],
-  ["Check-in / Check-out", "2pm / 11am · flexible for corporate groups with prior arrangement"],
+  ["Check-in / Check-out", "1pm / 11am · flexible for corporate groups with prior arrangement"],
   ["Host", "Radha K · +91 9886-523-779"],
   ["Google rating", "4.8★ · 221 reviews"],
   ["Saturday price", SATURDAY_DESCRIPTION],
