@@ -28,7 +28,7 @@ const SCHEMA = [
     "@context": "https://schema.org",
     "@type": "FAQPage",
     mainEntity: [
-      { "@type": "Question", name: "Is there a pet friendly farm stay near Bangalore?", acceptedAnswer: { "@type": "Answer", text: "Yes. Virama Farm Stay in Magadi Taluk, Karnataka is a pet friendly farm stay located 45km from Bangalore. ₹1,000 per pet. Pets are not allowed in the swimming pool or on the beds. Please bring your own pet food. Rated 4.8 stars across 217 Google reviews." } },
+      { "@type": "Question", name: "Is there a pet friendly farm stay near Bangalore?", acceptedAnswer: { "@type": "Answer", text: "Yes. Virama Farm Stay in Magadi Taluk, Karnataka is a pet friendly farm stay located 45km from Bangalore. ₹1,000 per pet. Pets are not allowed in the swimming pool or on the beds. Please bring your own pet food. Rated 4.8 stars across 221 Google reviews." } },
       { "@type": "Question", name: "Is Virama Farm Stay dog friendly?", acceptedAnswer: { "@type": "Answer", text: "Yes. ₹1,000 per pet. Pets are not allowed in the swimming pool or on the beds. Please bring your own pet food." } },
       { "@type": "Question", name: "What is the pet policy at Virama Farm Stay?", acceptedAnswer: { "@type": "Answer", text: "₹1,000 per pet. Pets are not allowed in the swimming pool or on the beds. Please bring your own pet food." } },
       { "@type": "Question", name: "How much space is available for dogs at Virama Farm Stay?", acceptedAnswer: { "@type": "Answer", text: "3 acres of open farm space with 4,000 trees — Areca Nut rows, Melia Dubia canopy, Mahogany grove, Teak, Lemon and fruit plants. This is genuine open farm land, not a small garden or a designated pet corner." } },

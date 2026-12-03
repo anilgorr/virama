@@ -29,11 +29,11 @@ const SCHEMA = {
 export const metadata: Metadata = {
   title: "About Virama Farm Stay — Radha K, Host & Founder | Near Bangalore",
   description:
-    "Meet Radha K, founder of Virama Farm Stay near Bangalore. A 3-acre private farm in Thorechannohalli, Magadi — 4,000 trees, 24hr pool, and home-cooked meals. Rated 4.8★ across 217 reviews.",
+    "Meet Radha K, founder of Virama Farm Stay near Bangalore. A 3-acre private farm in Thorechannohalli, Magadi — 4,000 trees, 24hr pool, and home-cooked meals. Rated 4.8★ across 221 reviews.",
   alternates: { canonical: "https://virama.in/about" },
   openGraph: {
     title: "About Virama Farm Stay — Radha K, Host & Founder | Near Bangalore",
-    description: "Meet Radha K, founder of Virama Farm Stay near Bangalore. 3-acre farm, 4,000 trees, 4.8★ · 217 reviews.",
+    description: "Meet Radha K, founder of Virama Farm Stay near Bangalore. 3-acre farm, 4,000 trees, 4.8★ · 221 reviews.",
     url: "https://virama.in/about",
     type: "profile",
   },

@@ -44,7 +44,7 @@ const STATS = [
   "South & North Indian Meals",
   "Pets Allowed",
   "45km Bangalore",
-  "4.8★ · 217 Reviews",
+  "4.8★ · 221 Reviews",
 ];
 
 const EXPERIENCES = [
@@ -155,7 +155,7 @@ const FAQS = [
 const PAA = [
   {
     q: "Is there a farm stay near Bangalore with a 24hr pool?",
-    a: "Yes. Virama Farm Stay in Magadi Taluk, 45km from Bangalore, has a 24-hour sand-filtered private pool with a gazebo. Rated 4.8★ by 217 guests.",
+    a: "Yes. Virama Farm Stay in Magadi Taluk, 45km from Bangalore, has a 24-hour sand-filtered private pool with a gazebo. Rated 4.8★ by 221 guests.",
   },
   {
     q: "What is the best farm stay near Bangalore for large groups?",
@@ -261,7 +261,7 @@ export default function Home() {
             </div>
             <span className="font-bold ml-1">4.8</span>
             <span className="opacity-50 mx-1">·</span>
-            <span className="font-medium">217 Google Reviews</span>
+            <span className="font-medium">221 Google Reviews</span>
             <span className="hidden sm:inline opacity-50 mx-1">·</span>
             <span className="hidden sm:inline font-medium text-accent">No booking fees</span>
           </div>
@@ -578,7 +578,7 @@ export default function Home() {
             <div className="flex justify-center mb-4 text-accent">
               {[...Array(5)].map((_, i) => <Star key={i} className="w-7 h-7 fill-current" />)}
             </div>
-            <h2 className="text-4xl md:text-5xl font-display font-bold text-primary mb-3">4.8★ · 217 Google Reviews</h2>
+            <h2 className="text-4xl md:text-5xl font-display font-bold text-primary mb-3">4.8★ · 221 Google Reviews</h2>
             <p className="text-muted-foreground">What guests say about Virama Farm Stay</p>
           </FadeIn>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
@@ -641,7 +641,7 @@ export default function Home() {
                 <ul className="space-y-2 text-sm text-muted-foreground">
                   <li className="flex items-start gap-2"><span className="text-accent font-bold">→</span> 45km from Bangalore city centre</li>
                   <li className="flex items-start gap-2"><span className="text-accent font-bold">→</span> ~1 hour via Mysore Road or Magadi Road</li>
-                  <li className="flex items-start gap-2"><span className="text-accent font-bold">→</span> GPS coordinates: 13.0978°N, 77.3933°E</li>
+                  <li className="flex items-start gap-2"><span className="text-accent font-bold">→</span> GPS coordinates: 13.0011°N, 77.2723°E</li>
                 </ul>
               </div>
               <div className="bg-primary text-primary-foreground rounded-2xl p-6">
@@ -701,15 +701,15 @@ export default function Home() {
           </FadeIn>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
             {[
-              { label: "Farm Stay Guide", slug: "best-farm-stay-near-bangalore", tag: "Farm Stay Guide", blurb: "The definitive 2025 guide to Virama — rooms, pricing, food, activities and real guest reviews." },
-              { label: "Weekend Getaway", slug: "weekend-getaway-from-bangalore", tag: "Weekend Guide", blurb: "Why 45km from Bangalore feels worlds away — the best farm weekend itinerary from Friday evening." },
-              { label: "Corporate Outing", slug: "corporate-outing-near-bangalore", tag: "Corporate Guide", blurb: "Full 2-day offsite plan, team-building activities, projector setup and per-person pricing." },
-              { label: "Birthday Party", slug: "birthday-party-near-bangalore", tag: "Events Guide", blurb: "Farm birthday venues near Bangalore — decoration checklist, timeline and complete pricing table." },
-              { label: "Pre-Wedding Photoshoot", slug: "pre-wedding-photoshoot-near-bangalore", tag: "Photoshoot Guide", blurb: "6 scenic backdrops, golden hour windows and how to combine a shoot with an overnight stay." },
-              { label: "Pet-Friendly Farm Stay", slug: "pet-friendly-farm-stay-near-bangalore", tag: "Pet Guide", blurb: "Bring your dog along — open grounds, ₹1,000/pet additional, and clear pet-friendly house rules." },
+              { label: "Farm Stay Guide", slug: "/farm-stay-near-bangalore", tag: "Farm Stay Guide", blurb: "Everything about staying at Virama — rooms, pricing, food, activities and recent guest reviews." },
+              { label: "Weekend Getaway", slug: "/blog/weekend-getaway-from-bangalore", tag: "Weekend Guide", blurb: "Why 45km from Bangalore feels worlds away — the best farm weekend itinerary from Friday evening." },
+              { label: "Corporate Outing", slug: "/blog/corporate-outing-near-bangalore", tag: "Corporate Guide", blurb: "Full 2-day offsite plan, team-building activities, projector setup and per-person pricing." },
+              { label: "Birthday Party", slug: "/blog/birthday-party-near-bangalore", tag: "Events Guide", blurb: "Farm birthday venues near Bangalore — decoration checklist, timeline and complete pricing table." },
+              { label: "Pre-Wedding Photoshoot", slug: "/blog/pre-wedding-photoshoot-near-bangalore", tag: "Photoshoot Guide", blurb: "6 scenic backdrops, golden hour windows and how to combine a shoot with an overnight stay." },
+              { label: "Pet-Friendly Farm Stay", slug: "/blog/pet-friendly-farm-stay-near-bangalore", tag: "Pet Guide", blurb: "Bring your dog along — open grounds, ₹1,000/pet additional, and clear pet-friendly house rules." },
             ].map(({ label, slug, tag, blurb }) => (
               <FadeIn key={slug}>
-                <a href={`/blog/${slug}`} className="group block bg-card rounded-2xl border border-border hover:border-primary/30 hover:shadow-lg transition-all p-6">
+                <a href={slug} className="group block bg-card rounded-2xl border border-border hover:border-primary/30 hover:shadow-lg transition-all p-6">
                   <span className="inline-block text-xs font-semibold uppercase tracking-wider text-accent mb-3">{tag}</span>
                   <h3 className="font-display font-bold text-primary text-lg mb-2 group-hover:text-accent transition-colors">{label}</h3>
                   <p className="text-sm text-muted-foreground leading-relaxed">{blurb}</p>

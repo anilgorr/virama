@@ -286,7 +286,7 @@ export default function Weddings() {
             <div>
               <p className="font-semibold text-primary mb-1">Virama Farm Stay</p>
               <p className="text-muted-foreground text-sm">Sy no 5/2, Thorechannohalli, Magadi, Karnataka 562120</p>
-              <p className="text-muted-foreground text-sm mt-1">45km from Bangalore · GPS: 13.0978, 77.3933 · Google Maps directions available on request</p>
+              <p className="text-muted-foreground text-sm mt-1">45km from Bangalore · GPS: 13.0011, 77.2723 · Google Maps directions available on request</p>
             </div>
           </div>
         </FadeIn>

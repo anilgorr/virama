@@ -54,7 +54,7 @@ const QUICK_FACTS = [
   ["Capacity", "Up to 28 guests"],
   ["Check-in / Check-out", "Check-in: 2pm · Check-out: 11am (1 night 2 day stay)"],
   ["Pets", "₹1,000/pet · not in pool or on beds"],
-  ["Google rating", "4.8★ · 217 reviews"],
+  ["Google rating", "4.8★ · 221 reviews"],
   ["Host", "Radha K · +91 9886-523-779"],
   ["Saturday price", SATURDAY_DESCRIPTION],
   ["Sun–Friday price", "Couple ₹11,000 including food for 2; groups of 3–28: ₹3,100/person stay + ₹1,200/person food"],
@@ -107,7 +107,7 @@ const WHO_TABLE = [
 ];
 
 const COMPARISON = [
-  { dest: "Virama Farm Stay", dist: "45km · 1hr", price: "Saturday ₹42,000 stay (up to 20) + ₹1,200/person food", highlights: "One private villa, pool, bonfire, 6 rooms, activities, pets allowed (₹1,000/pet · not in pool or on beds)", rating: "4.8★ · 217 reviews" },
+  { dest: "Virama Farm Stay", dist: "45km · 1hr", price: "Saturday ₹42,000 stay (up to 20) + ₹1,200/person food", highlights: "One private villa, pool, bonfire, 6 rooms, activities, pets allowed (₹1,000/pet · not in pool or on beds)", rating: "4.8★ · 221 reviews" },
   { dest: "Nandi Hills", dist: "60km · 1.5hr", price: "Hotel rates vary", highlights: "Sunrise views, cycling, fortress. Public location. No private pool.", rating: "Public site" },
   { dest: "Savandurga", dist: "60km · 1.5hr", price: "Day trip — no stay", highlights: "Rock climbing, trekking, Arkavathi river. No overnight facilities on site.", rating: "Day trip only" },
   { dest: "Coorg", dist: "250km · 5hr", price: "₹8,000–₹25,000/night", highlights: "Coffee estates, Dubare, Abbey Falls. Beautiful but a 5hr drive each way on a 48hr weekend.", rating: "Premium option" },
@@ -125,7 +125,7 @@ const REVIEWS = [
 ];
 
 const FAQS = [
-  { q: "What are the best weekend getaways from Bangalore?", a: "For a private, nature-focused weekend getaway from Bangalore within 50km, Virama Farm Stay in Magadi Taluk is one of the most highly rated options — 4.8 stars across 217 Google reviews. It offers 3 acres of open farm, a 24hr sand-filtered pool, complimentary bonfire, 5 rope activities, foosball, badminton, outdoor projector and South and North Indian meals. For longer getaways: Coorg (250km), Kabini (220km), Chikmagalur (240km)." },
+  { q: "What are the best weekend getaways from Bangalore?", a: "For a private, nature-focused weekend getaway from Bangalore within 50km, Virama Farm Stay in Magadi Taluk is one of the most highly rated options — 4.8 stars across 221 Google reviews. It offers 3 acres of open farm, a 24hr sand-filtered pool, complimentary bonfire, 5 rope activities, foosball, badminton, outdoor projector and South and North Indian meals. For longer getaways: Coorg (250km), Kabini (220km), Chikmagalur (240km)." },
   { q: "How far is Virama Farm Stay from Bangalore for a weekend trip?", a: "Virama Farm Stay is 45km from Bangalore city centre — approximately 1 hour via Mysore Road or Magadi Road. It is one of the closest private farm stays with a full pool, bonfire, activities and home-cooked meals within Karnataka." },
   { q: "What is the cost of a weekend getaway from Bangalore at Virama?", a: PRICING_SUMMARY + " For 20 guests on Saturday: ₹66,000 including food (₹3,300/person)." },
   { q: "What is the ideal weekend getaway itinerary from Bangalore at Virama?", a: "Day 1: Arrive by 2pm, explore the farm, rope activities at 4pm, pool at 5:30pm, bonfire at 7:30pm, dinner, late-night swim. Day 2: Nature walk at 6:30am, yoga, breakfast, final swim, check-out by 11am. The full itinerary is in the guide above." },
@@ -194,7 +194,7 @@ export default function WeekendGetawayFromBangalore() {
       {/* Rating bar */}
       <div className="bg-primary text-primary-foreground">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 py-3 flex flex-wrap items-center gap-x-6 gap-y-1 text-sm font-medium">
-          <span className="flex items-center gap-1"><Star className="w-4 h-4 fill-yellow-400 text-yellow-400" /> 4.8 / 5 · 217 Google Reviews</span>
+          <span className="flex items-center gap-1"><Star className="w-4 h-4 fill-yellow-400 text-yellow-400" /> 4.8 / 5 · 221 Google Reviews</span>
           <span className="flex items-center gap-1"><MapPin className="w-4 h-4" /> 45km from Bangalore</span>
           <span>🏊 24hr Pool</span>
           <span>🔥 Complimentary Bonfire</span>
@@ -212,7 +212,7 @@ export default function WeekendGetawayFromBangalore() {
               <p className="text-lg md:text-xl text-foreground leading-relaxed mb-4 font-serif">
                 A weekend getaway from Bangalore within 50km means 1 hour by road and 2 full days away
                 from the city — no long drive eating into your break.{" "}
-                <strong>Virama Farm Stay in Magadi Taluk</strong> (45km) is rated 4.8★ by 217 guests
+                <strong>Virama Farm Stay in Magadi Taluk</strong> (45km) is rated 4.8★ by 221 guests
                 and offers a private 3-acre farm with 24hr pool, complimentary bonfire, home-cooked
                 meals and 5 rope activities.
               </p>
@@ -528,7 +528,7 @@ export default function WeekendGetawayFromBangalore() {
             {/* Section 10 — Reviews */}
             <section id="reviews" className="mb-14">
               <h2 className="font-display text-2xl md:text-3xl font-bold text-primary mb-2">What Guests Say</h2>
-              <p className="text-muted-foreground mb-8">4.8★ across 217 Google reviews.</p>
+              <p className="text-muted-foreground mb-8">4.8★ across 221 Google reviews.</p>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
                 {REVIEWS.map((r) => (
                   <div key={r.name} className="p-5 rounded-2xl bg-card border border-border flex flex-col gap-3">
@@ -588,7 +588,7 @@ export default function WeekendGetawayFromBangalore() {
                   { step: "1", title: "WhatsApp Radha K", body: "Message +91 9886-523-779 with your preferred dates, group size and whether it's a Sun–Friday or Sat–Sunday booking. No booking platform, no fees." },
                   { step: "2", title: "Confirm availability", body: "Radha K confirms dates. Weekend bookings (Sat–Sun) fill 2–3 weeks in advance. Book early." },
                   { step: "3", title: "Pay a partial advance", body: "A partial advance secures the booking. Balance at check-in. No cancellation fee with reasonable advance notice." },
-                  { step: "4", title: "Get directions and arrive", body: "Sy no 5/2, Thorechannohalli, Magadi, Karnataka 562120. GPS: 13.0978°N, 77.3933°E. Free on-site parking. Check-in from 2pm." },
+                  { step: "4", title: "Get directions and arrive", body: "Sy no 5/2, Thorechannohalli, Magadi, Karnataka 562120. GPS: 13.0011°N, 77.2723°E. Free on-site parking. Check-in from 2pm." },
                 ].map((item) => (
                   <div key={item.step} className="flex gap-4 p-5 rounded-xl bg-card border border-border">
                     <span className="flex-shrink-0 w-8 h-8 rounded-full bg-primary text-primary-foreground flex items-center justify-center text-sm font-bold">{item.step}</span>
@@ -655,7 +655,7 @@ export default function WeekendGetawayFromBangalore() {
               <p className="text-xs uppercase tracking-widest text-muted-foreground font-semibold mb-4">Explore Virama</p>
               <div className="flex flex-wrap gap-2">
                 {[
-                  ["Best Farm Stay Guide", "/blog/best-farm-stay-near-bangalore"],
+                  ["Best Farm Stay Guide", "/farm-stay-near-bangalore"],
                   ["Birthday Party Guide", "/blog/birthday-party-near-bangalore"],
                   ["Pet Friendly Guide", "/blog/pet-friendly-farm-stay-near-bangalore"],
                   ["Pre-Wedding Shoot Guide", "/blog/pre-wedding-photoshoot-near-bangalore"],

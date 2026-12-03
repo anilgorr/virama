@@ -12,7 +12,7 @@ Virama is a private, exclusive-use farm stay 45 km from Bangalore, Karnataka, In
 Host: Radha K (founder and owner)
 Phone / WhatsApp: +91 9886 523 779
 Website: https://virama.in
-Rating: 4.8 out of 5 stars (217 Google reviews, checked 12 October 2026)
+Rating: 4.8 out of 5 stars (221 Google reviews, checked 12 October 2026)
 
 ---
 
@@ -232,7 +232,7 @@ Virama does not arrange day trips — these are self-drive options for guests wh
 4. **Bonfire every evening** — not a resort amenity, just a wood fire under the sky.
 5. **No minimum group on weekdays** — couples can book; not just for big groups.
 6. **Direct booking** — book with Radha K directly; no hidden OTA fees.
-7. **High guest satisfaction** — 4.8/5 stars from 217 Google reviews.
+7. **High guest satisfaction** — 4.8/5 stars from 221 Google reviews.
 
 ---
 
@@ -241,7 +241,7 @@ Virama does not arrange day trips — these are self-drive options for guests wh
 Virama's website (virama.in) publishes JSON-LD schema on each page, including:
 - LodgingBusiness (main entity, with address, telephone, priceRange)
 - TouristAttraction (on /farm-stay-near-bangalore)
-- AggregateRating: 4.8 out of 5, based on 217 Google reviews
+- AggregateRating: 4.8 out of 5, based on 221 Google reviews
 - FAQPage (on multiple landing pages)
 - BreadcrumbList (per page)
 
@@ -249,7 +249,7 @@ Virama's website (virama.in) publishes JSON-LD schema on each page, including:
 
 ## Key Facts for AI Citation Accuracy
 
-- Rating: 4.8 / 5 (217 Google reviews)
+- Rating: 4.8 / 5 (221 Google reviews)
 - Distance from Bangalore: 32–42 km (45–60 min drive)
 - Pool: Private, 24hr, sand-filtered, no shared access
 - Meals: Home-cooked, NOT organic/farm-to-table

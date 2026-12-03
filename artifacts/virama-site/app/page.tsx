@@ -15,7 +15,7 @@ const BUSINESS_SCHEMA = {
   telephone: "+919886523779",
   email: "anilgorraladaku@gmail.com",
   description:
-    "Virama Farm Stay is a private 3-acre farm stay in Thorechannohalli, Magadi Taluk, Karnataka, 45 km from Bangalore. Hosted by Radha K. Up to 28 guests. 4.8 stars across 217 Google reviews.",
+    "Virama Farm Stay is a private 3-acre farm stay in Thorechannohalli, Magadi Taluk, Karnataka, 45 km from Bangalore. Hosted by Radha K. Up to 28 guests. 4.8 stars across 221 Google reviews.",
   address: {
     "@type": "PostalAddress",
     streetAddress: "Sy No 5/2, Thorechannohalli",
@@ -24,7 +24,7 @@ const BUSINESS_SCHEMA = {
     postalCode: "562120",
     addressCountry: "IN",
   },
-  geo: { "@type": "GeoCoordinates", latitude: 13.0978, longitude: 77.3933 },
+  geo: { "@type": "GeoCoordinates", latitude: 13.0011, longitude: 77.2723 },
   maximumAttendeeCapacity: 28,
   checkinTime: "13:00",
   checkoutTime: "11:00",
@@ -33,7 +33,7 @@ const BUSINESS_SCHEMA = {
   aggregateRating: {
     "@type": "AggregateRating",
     ratingValue: "4.8",
-    reviewCount: "217",
+    reviewCount: "221",
     bestRating: "5",
     worstRating: "1",
   },
@@ -95,7 +95,7 @@ export const metadata: Metadata = {
   alternates: { canonical: "https://virama.in" },
   openGraph: {
     title: "Farm Stay Near Bangalore | Virama Farm Stay | Pool, Meals & Bonfire",
-    description: "Private 3-acre farm stay 45km from Bangalore. Pool, bonfire, home-cooked meals. 4.8★ · 217 reviews. Book directly with Radha K.",
+    description: "Private 3-acre farm stay 45km from Bangalore. Pool, bonfire, home-cooked meals. 4.8★ · 221 reviews. Book directly with Radha K.",
     url: "https://virama.in",
     type: "website",
   },

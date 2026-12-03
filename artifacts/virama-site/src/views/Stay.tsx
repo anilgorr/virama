@@ -69,7 +69,7 @@ export default function Stay() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3 flex flex-wrap items-center gap-x-6 gap-y-1 text-sm font-medium">
           <span className="flex items-center gap-1.5">
             <Star className="w-4 h-4 fill-yellow-400 text-yellow-400" />
-            <strong>4.8 / 5</strong>&nbsp;· 217 Google Reviews
+            <strong>4.8 / 5</strong>&nbsp;· 221 Google Reviews
           </span>
           <span className="hidden sm:block text-primary-foreground/40">·</span>
           <span className="flex items-center gap-1.5">

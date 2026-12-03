@@ -323,9 +323,40 @@
   status = 301
   force = true
 
+# Merged into /farm-stay-near-bangalore on 2026-12-03 (one page per search intent)
+[[redirects]]
+  from = "/blog/best-farm-stay-near-bangalore"
+  to = "/farm-stay-near-bangalore"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/best-farm-stay-near-bangalore/"
+  to = "/farm-stay-near-bangalore"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/farm-stays-in-and-around-bangalore"
+  to = "/farm-stay-near-bangalore"
+  status = 301
+  force = true
+
 [[redirects]]
   from = "/farm-stays-in-and-around-bangalore/"
-  to = "/farm-stays-in-and-around-bangalore"
+  to = "/farm-stay-near-bangalore"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/a-relaxing-getaway-best-farmstay-near-bangalore"
+  to = "/farm-stay-near-bangalore"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/a-relaxing-getaway-best-farmstay-near-bangalore/"
+  to = "/farm-stay-near-bangalore"
   status = 301
   force = true
 

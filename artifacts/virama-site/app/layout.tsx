@@ -49,8 +49,8 @@ export const metadata: Metadata = {
   other: {
     "geo.region": "IN-KA",
     "geo.placename": "Magadi Taluk, Karnataka, India",
-    "geo.position": "13.0978;77.3933",
-    "ICBM": "13.0978, 77.3933",
+    "geo.position": "13.0011;77.2723",
+    "ICBM": "13.0011, 77.2723",
   },
 };
 

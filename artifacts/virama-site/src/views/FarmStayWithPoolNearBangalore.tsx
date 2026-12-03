@@ -116,7 +116,7 @@ export default function FarmStayWithPoolNearBangalore() {
             exclusively yours. No timeslots. No other guests. No sharing.
           </p>
           <div className="flex items-center justify-center gap-4 text-sm text-white/75 mb-10">
-            <span>4.8★ · 217 reviews</span>
+            <span>4.8★ · 221 reviews</span>
             <span>·</span>
             <span>₹11,000 (couple including food, Sun–Fri)</span>
           </div>
@@ -149,7 +149,7 @@ export default function FarmStayWithPoolNearBangalore() {
               <strong>private 24-hour sand-filtered swimming pool</strong> that is exclusively yours
               during your stay — no shared timeslots, no other guests. The whole
               3-acre property is booked to one group at a time, with a gazebo beside the
-              pool. Rated <strong>4.8★ across 217 Google reviews</strong>. Weekday stays start at{" "}
+              pool. Rated <strong>4.8★ across 221 Google reviews</strong>. Weekday stays start at{" "}
               <strong>₹11,000 including food for 2</strong> for a couple; Saturday full-property stay is{" "}
               <strong>₹42,000 for up to 20 guests</strong>, plus ₹1,200/person food. The existing 21–28 guest stay rate remains ₹2,000/person.
             </p>

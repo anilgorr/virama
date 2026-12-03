@@ -10,7 +10,7 @@ const BUSINESS_SCHEMA = {
   url: "https://virama.in",
   telephone: "+919886523779",
   description:
-    "Virama Farm Stay is a private 3-acre property in Thorechannohalli, Magadi Taluk, Karnataka, 45 km from Bangalore. Up to 28 guests, exclusively. Rated 4.8 stars across 217 reviews. Hosted by Radha K.",
+    "Virama Farm Stay is a private 3-acre property in Thorechannohalli, Magadi Taluk, Karnataka, 45 km from Bangalore. Up to 28 guests, exclusively. Rated 4.8 stars across 221 reviews. Hosted by Radha K.",
   address: {
     "@type": "PostalAddress",
     streetAddress: "Sy No 5/2, Thorechannohalli",
@@ -19,7 +19,7 @@ const BUSINESS_SCHEMA = {
     postalCode: "562120",
     addressCountry: "IN",
   },
-  geo: { "@type": "GeoCoordinates", latitude: 13.0978, longitude: 77.3933 },
+  geo: { "@type": "GeoCoordinates", latitude: 13.0011, longitude: 77.2723 },
   maximumAttendeeCapacity: 28,
   checkinTime: "13:00",
   checkoutTime: "11:00",
@@ -27,7 +27,7 @@ const BUSINESS_SCHEMA = {
   aggregateRating: {
     "@type": "AggregateRating",
     ratingValue: "4.8",
-    reviewCount: "217",
+    reviewCount: "221",
     bestRating: "5",
     worstRating: "1",
   },
@@ -107,12 +107,12 @@ const FAQ_SCHEMA = {
 export const metadata: Metadata = {
   title: "Virama Farm Stay — Facts, Pricing & Quick Answers | Near Bangalore",
   description:
-    "Virama facts: max 28 guests. Sun–Friday couple ₹11,000 including food; groups ₹3,100/person stay + ₹1,200/person food. Saturday villa ₹42,000 up to 20 guests. 4.8★ / 217 reviews.",
+    "Virama facts: max 28 guests. Sun–Friday couple ₹11,000 including food; groups ₹3,100/person stay + ₹1,200/person food. Saturday villa ₹42,000 up to 20 guests. 4.8★ / 221 reviews.",
   alternates: { canonical: "https://virama.in/why-virama" },
   openGraph: {
     title: "Virama Farm Stay — Facts, Pricing & Quick Answers",
     description:
-      "Up to 28 guests · Couple ₹11,000 including food (Sun–Fri) · Saturday stay ₹42,000 up to 20 guests + food · 4.8★ 217 reviews · 45km Bangalore · Direct booking.",
+      "Up to 28 guests · Couple ₹11,000 including food (Sun–Fri) · Saturday stay ₹42,000 up to 20 guests + food · 4.8★ 221 reviews · 45km Bangalore · Direct booking.",
     url: "https://virama.in/why-virama",
     type: "website",
   },

@@ -37,7 +37,7 @@ const SCHEMA = {
 export default function About() {
   useSeo({
     title: "About Virama Farm Stay — Radha K, Host & Founder | Near Bangalore",
-    description: "Meet Radha K, founder of Virama Farm Stay near Bangalore. A 3-acre private farm in Thorechannohalli, Magadi — 4,000 trees, 24hr pool, and home-cooked meals. Rated 4.8★ across 217 reviews.",
+    description: "Meet Radha K, founder of Virama Farm Stay near Bangalore. A 3-acre private farm in Thorechannohalli, Magadi — 4,000 trees, 24hr pool, and home-cooked meals. Rated 4.8★ across 221 reviews.",
     canonicalPath: "/about",
     schema: SCHEMA,
   });
@@ -58,7 +58,7 @@ export default function About() {
           </p>
           <div className="flex flex-wrap justify-center gap-4 mt-8 text-sm">
             <span className="flex items-center gap-2 bg-white/10 rounded-full px-4 py-2">
-              <Star className="w-4 h-4 fill-yellow-400 text-yellow-400" /> 4.8★ · 217 Google Reviews
+              <Star className="w-4 h-4 fill-yellow-400 text-yellow-400" /> 4.8★ · 221 Google Reviews
             </span>
             <span className="flex items-center gap-2 bg-white/10 rounded-full px-4 py-2">
               <Leaf className="w-4 h-4 text-accent" /> 3 Acres · 4,000 Trees
@@ -85,7 +85,7 @@ export default function About() {
                 The farm in Thorechannohalli, Magadi Taluk was her family's agricultural land — 3 acres planted with Areca Nut, Melia Dubia, Mahogany, Teak, Lemon and Jackfruit trees over many years. Opening it as a farm stay was a deliberate decision to share the land with people from Bangalore who rarely get to experience what a real Karnataka farm looks and feels like.
               </p>
               <p className="text-lg text-muted-foreground leading-relaxed mb-8">
-                Radha K oversees every aspect of the stay — the food prepared by the in-house cook, the maintenance of the pool, the firewood for the bonfire, the cleanliness of the rooms. The 4.8-star rating across 217 Google reviews reflects that personal involvement.
+                Radha K oversees every aspect of the stay — the food prepared by the in-house cook, the maintenance of the pool, the firewood for the bonfire, the cleanliness of the rooms. The 4.8-star rating across 221 Google reviews reflects that personal involvement.
               </p>
               <div className="space-y-3">
                 <a href="tel:+919886523779" className="flex items-center gap-3 text-foreground hover:text-accent transition-colors">
@@ -160,7 +160,7 @@ export default function About() {
                 The in-house cook prepares breakfast, lunch, high tea and dinner fresh every day — South Indian (idli, dosa, rasam, sambhar) or North Indian (roti, dal, sabzi) depending on the group's preference. Guests consistently cite the food as one of the highlights of the stay.
               </p>
               <p className="mb-4">
-                Virama is 45km from Bangalore city centre via Mysore Road or Magadi Road — approximately a 1-hour drive. GPS coordinates: 13.0978°N, 77.3933°E. Thorechannohalli, Magadi Taluk, Karnataka 562120.
+                Virama is 45km from Bangalore city centre via Mysore Road or Magadi Road — approximately a 1-hour drive. GPS coordinates: 13.0011°N, 77.2723°E. Thorechannohalli, Magadi Taluk, Karnataka 562120.
               </p>
             </div>
           </div>

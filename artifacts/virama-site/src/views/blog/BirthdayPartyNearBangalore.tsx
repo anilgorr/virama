@@ -235,7 +235,7 @@ export default function BirthdayPartyNearBangalore() {
       {/* Rating bar */}
       <div className="bg-primary text-primary-foreground">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 py-3 flex flex-wrap items-center gap-x-6 gap-y-1 text-sm font-medium">
-          <span className="flex items-center gap-1"><Star className="w-4 h-4 fill-yellow-400 text-yellow-400" /> 4.8 / 5 · 217 Google Reviews</span>
+          <span className="flex items-center gap-1"><Star className="w-4 h-4 fill-yellow-400 text-yellow-400" /> 4.8 / 5 · 221 Google Reviews</span>
           <span className="flex items-center gap-1"><MapPin className="w-4 h-4" /> 45km from Bangalore</span>
           <span>🎂 Private Farm Venue</span>
           <span>🏊 24hr Pool</span>
@@ -507,7 +507,7 @@ export default function BirthdayPartyNearBangalore() {
                 What Birthday Groups Say
               </h2>
               <p className="text-muted-foreground mb-8">
-                4.8★ across 217 Google reviews. Here is a selection from groups who celebrated at Virama.
+                4.8★ across 221 Google reviews. Here is a selection from groups who celebrated at Virama.
               </p>
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
                 {REVIEWS.map((r) => (
@@ -543,7 +543,7 @@ export default function BirthdayPartyNearBangalore() {
                   { step: "1", title: "Check the date", body: "WhatsApp Radha K at +91 9886-523-779 with your preferred dates. Weekend bookings (Sat–Sun) are most popular for birthday groups — confirm early." },
                   { step: "2", title: "Confirm group size", body: "Let Radha K know your headcount. She will confirm room allocation, food quantities and any specific requirements your group has." },
                   { step: "3", title: "Confirm booking", body: "A partial advance confirms the booking. No OTA platforms, no booking fees. Direct booking with the host." },
-                  { step: "4", title: "Share the farm address with your group", body: "Sy no 5/2, Thorechannohalli, Magadi, Karnataka 562120. GPS: 13.0978°N, 77.3933°E. Free on-site parking for 10+ vehicles." },
+                  { step: "4", title: "Share the farm address with your group", body: "Sy no 5/2, Thorechannohalli, Magadi, Karnataka 562120. GPS: 13.0011°N, 77.2723°E. Free on-site parking for 10+ vehicles." },
                 ].map((item) => (
                   <div key={item.step} className="flex gap-4 p-5 rounded-xl bg-card border border-border">
                     <span className="flex-shrink-0 w-8 h-8 rounded-full bg-primary text-primary-foreground flex items-center justify-center text-sm font-bold">
@@ -626,7 +626,7 @@ export default function BirthdayPartyNearBangalore() {
               <p className="text-xs uppercase tracking-widest text-muted-foreground font-semibold mb-4">Explore Virama</p>
               <div className="flex flex-wrap gap-2">
                 {[
-                  ["Farm Stay Guide", "/blog/best-farm-stay-near-bangalore"],
+                  ["Farm Stay Guide", "/farm-stay-near-bangalore"],
                   ["Pet Friendly Guide", "/blog/pet-friendly-farm-stay-near-bangalore"],
                   ["Pre-Wedding Shoot Guide", "/blog/pre-wedding-photoshoot-near-bangalore"],
                   ["Weekend Getaway Guide", "/blog/weekend-getaway-from-bangalore"],

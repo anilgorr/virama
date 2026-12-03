@@ -30,7 +30,7 @@ export const FACTS = {
 
   rating: {
     value: "4.8",
-    count: 217,
+    count: 221,
   },
 
   host: "Radha K",
@@ -44,7 +44,7 @@ export const FACTS = {
     full: "Sy No 5/2, Thorechannohalli, Magadi Taluk, Karnataka 562120",
   },
 
-  coordinates: { lat: 13.0978, lng: 77.3933 },
+  coordinates: { lat: 13.0011, lng: 77.2723 },
 
   amenities: [
     "24-hour sand-filtered pool",

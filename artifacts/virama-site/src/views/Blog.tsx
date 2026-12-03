@@ -16,14 +16,14 @@ const farmEntranceImg = "/images/farm-stay-entrance_1773400174119.webp";
 
 const posts = [
   {
-    slug: "/blog/best-farm-stay-near-bangalore",
+    slug: "/farm-stay-near-bangalore",
     tag: "Farm Stay Guide",
-    title: "Best Farm Stay Near Bangalore 2025: A Complete Guide",
+    title: "Farm Stay Near Bangalore: Virama, 45 km from the City",
     excerpt:
       "Finding a genuinely good farm stay near Bangalore is harder than it sounds. This guide covers what to look for — distance, exclusivity, activities, food — and why Virama Farm Stay in Magadi Taluk consistently tops the list.",
     author: "Radha K",
     date: "January 15, 2025",
-    updated: "March 2025",
+    updated: "December 2026",
     readTime: "11 min read",
     img: postHero,
     alt: "Virama Farm Stay near Bangalore — lush 3-acre property with pool and 4,000 trees",

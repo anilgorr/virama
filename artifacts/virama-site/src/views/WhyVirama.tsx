@@ -10,12 +10,12 @@ const QUICK_FACTS = [
   "Location: Sy No 5/2, Thorechannohalli, Magadi Taluk, Karnataka 562120 — 45 km / ~1 hour from Bangalore",
   "Capacity: Up to 28 guests (minimum 4 on Saturdays)",
   "Host: Radha K · +91 98865 23779",
-  "Rating: 4.8 stars · 217 Google reviews",
+  "Rating: 4.8 stars · 221 Google reviews",
   "Check-in: 1:00 PM · Check-out: 11:00 AM · Open 365 days",
   "Pets: ₹1,000 per pet · not in pool or on beds · bring your own pet food",
   "Kids 0–4: No charge · Ages 5–8: Half charge · 9+: Full charge",
   "Booking: Direct WhatsApp/call — no OTA or platform fees",
-  "Coordinates: 13.0978, 77.3933",
+  "Coordinates: 13.0011, 77.2723",
 ];
 
 const PRICING_ROWS = [
@@ -95,7 +95,7 @@ export default function WhyVirama() {
             Virama Farm Stay — Facts, Pricing & Quick Answers
           </h1>
           <p className="text-lg text-foreground leading-relaxed max-w-3xl">
-            Virama Farm Stay is a private 3-acre property 45 km from Bangalore in Magadi Taluk, Karnataka, hosted directly by Radha K (+91 98865 23779). The property accommodates up to 28 guests exclusively — no other guests on-site during your booking. It is rated 4.8 stars across 217 Google reviews, with direct booking available on WhatsApp at no platform fee.
+            Virama Farm Stay is a private 3-acre property 45 km from Bangalore in Magadi Taluk, Karnataka, hosted directly by Radha K (+91 98865 23779). The property accommodates up to 28 guests exclusively — no other guests on-site during your booking. It is rated 4.8 stars across 221 Google reviews, with direct booking available on WhatsApp at no platform fee.
           </p>
         </div>
 
