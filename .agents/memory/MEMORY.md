@@ -1,0 +1,6 @@
+- [Route-specific head schema](route-specific-head-schema.md) — static Next.js pages can use a pathname-aware head component for homepage-only JSON-LD.
+- [Google review verification](google-review-verification.md) — verify live ratings with Google's review summary, not search snippets quoting this website.
+- [Amenity wording](amenity-wording.md) — user-confirmed limits on gazebo, zipline, pool treatment, badminton and projector claims.
+- [Villa room clarity](villa-room-clarity.md) — every 6BHK villa label must clarify five king rooms plus one 10-bed bunker room.
+- [Preview after export builds](preview-after-export-builds.md) — restart the preview after static-export checks, not concurrently, to avoid missing CSS/JS.
+- [Pricing policy](pricing-policy.md) — couple package includes food; price updates must preserve existing guest limits unless explicitly changed.

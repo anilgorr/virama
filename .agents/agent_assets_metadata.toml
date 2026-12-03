@@ -1,0 +1,73 @@
+uploads = []
+generated = []
+
+[[outputs]]
+id = "OWfGxObkoq0ka2RADNeOE"
+uri = "file://virama-site-netlify.zip"
+type = "unspecified"
+title = "virama-site-netlify.zip — with mobile LCP fixes (13.12 MB, 168 files)"
+logical_id = "5a059bcd-a794-486e-88d5-8df39d73919c"
+
+[[outputs]]
+id = "RMrWHrmBezvy6EMMMaRnB"
+uri = "file://artifacts/virama-site/virama-final.zip"
+type = "unspecified"
+title = "virama-final.zip — updated deployment package"
+logical_id = "9a21a73d-1306-4056-aafd-64223171fae0"
+
+[[outputs]]
+id = "4J7p_6MYtuXqOllO31geC"
+uri = "file://artifacts/virama-site/virama-site.zip"
+type = "unspecified"
+title = "virama-site.zip — schema fix for Search Console error"
+logical_id = "12ea7f6c-1d65-4c58-b303-c14aeb485e0a"
+
+[[outputs]]
+id = "n7-Nl2lHLE_620Ip2b35M"
+uri = "file://artifacts/virama-site/virama-deploy.zip"
+type = "unspecified"
+title = "Virama Farm Stay Netlify ZIP"
+description = "Fresh production build packaged for Netlify drag-and-drop deployment."
+logical_id = "ff1611ce-b01d-429a-9324-73ced422fe6c"
+
+[[outputs]]
+id = "hqQnPKzc5dFiQ1zmzg1FW"
+uri = "file://generated-artifacts/virama-netlify-video-and-reviews.zip"
+type = "unspecified"
+title = "Virama — Netlify-ready site ZIP"
+description = "Verified 19 MB static site bundle with the homepage video and updated Google rating/count. Upload to the existing Netlify project's Already built it area to publish."
+logical_id = "50b6b8d9-f489-4d9b-a752-bbb8b75a06cc"
+content_hash = "sha256:e51f6c50f6a5078d7c29236ef339e58cc1c31837c4ff6756ca3cce10598bca74"
+size = 19971460
+mtime_ms = 1791825131092
+storage_uri = "gcs://replit-rams-assets-sisko/rams/assets/repl:4d519daf-be8c-48cd-a3cf-7a4c2c7ce23b/50b6b8d9-f489-4d9b-a752-bbb8b75a06cc/6d9d1d8a-4220-4223-a761-34bdef7e55f7"
+storage_version_token = "1791825143856115"
+content_type = "application/octet-stream"
+
+[[outputs]]
+id = "Tsr6jdLRhAnHjgmC3Lf71"
+uri = "file://generated-artifacts/virama-netlify-latest-2026-10-28.zip"
+type = "unspecified"
+title = "Virama — Latest Netlify ZIP"
+description = "Complete verified static site, 19 MB. Includes the one-villa clarification, room breakdown, amenity corrections, homepage video and updated Google review figures. Upload to the existing Netlify project's deployment drop area, not the AI chat attachment field."
+logical_id = "ca5f9940-425c-4796-831b-2448792e27c9"
+content_hash = "sha256:a86944803749d8e25e8772da0eb809f70a54779c84816f14b65015796c382e06"
+size = 19971157
+mtime_ms = 1793199847263
+storage_uri = "gcs://replit-rams-assets-sisko/rams/assets/repl:4d519daf-be8c-48cd-a3cf-7a4c2c7ce23b/ca5f9940-425c-4796-831b-2448792e27c9/16bc211a-4336-4179-b1be-4a463e6c8fe9"
+storage_version_token = "1793199869873375"
+content_type = "application/octet-stream"
+
+[[outputs]]
+id = "vKPQVfu59OU5Vsuw0oAsw"
+uri = "file://generated-artifacts/virama-netlify-updated-prices-2026-11-03.zip"
+type = "unspecified"
+title = "Virama — Updated Netlify ZIP"
+description = "19 MB ZIP containing the complete website with updated prices, homepage video and earlier corrections. Ready for a manual Netlify upload."
+logical_id = "2e79293a-56c7-40cd-8add-1241ab840af4"
+content_hash = "sha256:b08009e41f9a1ca8cf437e14800c1ad25fc23704c7c0fe458bc61013b1f55073"
+size = 19971809
+mtime_ms = 1793680642009
+storage_uri = "gcs://replit-rams-assets-sisko/rams/assets/repl:4d519daf-be8c-48cd-a3cf-7a4c2c7ce23b/2e79293a-56c7-40cd-8add-1241ab840af4/bdcb519c-a6a1-4f71-9407-d349c1f18c21"
+storage_version_token = "1793680654337685"
+content_type = "application/octet-stream"

@@ -1,0 +1,16 @@
+packages:
+  "framer-motion": "For premium scroll animations, page transitions, and interactive UI elements"
+  "clsx": "Utility for conditionally joining classNames"
+  "tailwind-merge": "Utility for merging Tailwind classes safely"
+
+images:
+  - path: "artifacts/virama-site/public/images/logo.png"
+    description: "Minimalist elegant logo mark for a luxury farm stay, featuring a subtle leaf or tree motif in gold on a transparent background, high-end editorial style"
+    aspect_ratio: "1:1"
+  - path: "artifacts/virama-site/public/images/pattern.png"
+    description: "Subtle organic topographic line pattern or leaf texture in very faint gold/green, seamless background texture for a luxury farm stay website"
+    aspect_ratio: "16:9"
+
+notes:
+  - This is a purely static website based on the user's requirement. No backend API is implemented.
+  - State management for pricing calculator is local to the component.

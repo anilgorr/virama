@@ -1,0 +1,74 @@
+Options -Indexes
+RewriteEngine On
+
+# Force HTTPS
+RewriteCond %{HTTPS} off
+RewriteRule ^(.*)$ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+
+# Force non-www
+RewriteCond %{HTTP_HOST} ^www\.virama\.in [NC]
+RewriteRule ^(.*)$ https://virama.in/$1 [L,R=301]
+
+# 301 REDIRECTS — Old WordPress URLs
+RewriteRule ^home-updated/?$ / [R=301,L]
+RewriteRule ^farm-stays-in-and-around-bangalore/?$ /blog/best-farm-stay-near-bangalore [R=301,L]
+RewriteRule ^a-relaxing-getaway-best-farmstay-near-bangalore/?$ /blog/best-farm-stay-near-bangalore [R=301,L]
+RewriteRule ^private-and-luxury-stays-near-bangalore/?$ /blog/best-farm-stay-near-bangalore [R=301,L]
+RewriteRule ^farm-house-stay-in-bangalore/?$ /blog/best-farm-stay-near-bangalore [R=301,L]
+RewriteRule ^viramas-farmhouse-bangalores-best-weekend-hideaway/?$ /blog/best-farm-stay-near-bangalore [R=301,L]
+RewriteRule ^pre-wedding-photoshoot-places-bangalore/?$ /pre-wedding-photoshoot [R=301,L]
+RewriteRule ^blog-with-sidebar/?$ /blog [R=301,L]
+RewriteRule ^blog-details/?$ /blog [R=301,L]
+RewriteRule ^2097/?$ / [R=301,L]
+RewriteRule ^contact-us/?$ /contact [R=301,L]
+RewriteRule ^rooms/luxury-room/?$ /stay/king-rooms [R=301,L]
+RewriteRule ^category/uncategorized/?$ /blog [R=301,L]
+RewriteRule ^tag/prices/?$ /pricing [R=301,L]
+RewriteRule ^tag/holidays/?$ /blog [R=301,L]
+RewriteRule ^tag/farmhouse-near-bangalore-for-weekend/?$ /pricing [R=301,L]
+RewriteRule ^author/admin/?$ /about-us [R=301,L]
+
+# CLEAN URLS — remove .html extension
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteRule ^([^\.]+)$ $1.html [NC,L]
+
+# Redirect .html to clean URL (canonical)
+RewriteCond %{THE_REQUEST} /(.+)\.html[\s?] [NC]
+RewriteRule ^ /%1 [R=301,L]
+
+# Custom 404
+ErrorDocument 404 /404.html
+
+# PERFORMANCE — Browser Caching
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresByType image/jpg "access plus 1 year"
+  ExpiresByType image/jpeg "access plus 1 year"
+  ExpiresByType image/png "access plus 1 year"
+  ExpiresByType image/webp "access plus 1 year"
+  ExpiresByType image/svg+xml "access plus 1 year"
+  ExpiresByType text/css "access plus 1 month"
+  ExpiresByType application/javascript "access plus 1 month"
+  ExpiresByType text/html "access plus 1 day"
+  ExpiresByType application/json "access plus 1 day"
+  ExpiresByType application/manifest+json "access plus 1 week"
+</IfModule>
+
+# GZIP COMPRESSION
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html
+  AddOutputFilterByType DEFLATE text/css
+  AddOutputFilterByType DEFLATE application/javascript
+  AddOutputFilterByType DEFLATE application/json
+  AddOutputFilterByType DEFLATE image/svg+xml
+</IfModule>
+
+# SECURITY HEADERS
+<IfModule mod_headers.c>
+  Header always set X-Frame-Options "SAMEORIGIN"
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+  Header always set X-XSS-Protection "1; mode=block"
+  Header always set Permissions-Policy "camera=(), microphone=(), geolocation=()"
+</IfModule>

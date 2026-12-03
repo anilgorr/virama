@@ -1,21 +1,41 @@
 # virama.in
 
-Built files of the virama.in site, from Anil's export of 3 Nov 2026 with updated prices
-(couple ₹11,000 incl. food, Saturday ₹42,000, food ₹1,200/person).
+Source for the Virama Farm Stay website (https://virama.in), exported from the
+`Virama` Repl on Replit on 3 Dec 2026.
 
-As of 3 Dec 2026 this is NEWER than what is live: the Netlify production deploy
-(`6ae20f4e6ba6b1d398a3e349`, 28 Oct 2026, project `classy-mermaid-c4209d`) still shows the
-old prices. The first commit in this repo is that live deploy, for reference.
+## Layout
 
-This is the **built output** of a Next.js static export (`output: 'export'`), not the
-original Next.js source. Each route is a plain `.html` file (with a matching `.txt`
-RSC payload), and `_next/static` holds the compiled JS/CSS chunks.
+pnpm workspace (Node 24 on Replit, Node 20 on Netlify).
 
-- `netlify.toml`: redirects (www → apex, legacy WordPress URLs), headers, functions dir
-- `netlify/functions/availability.js`: the one serverless function (booking availability)
-- `images/`, `videos/`, `fonts/`: static assets
-- `.htaccess`: Apache config for GoDaddy hosting (ignored by Netlify)
-- `sitemap.xml`, `robots.txt`, `llms.txt`, `.well-known/`: SEO / AI-crawler files
+- `artifacts/virama-site/`: **the website**. Next.js 15 App Router, Tailwind 4, static
+  export (`output: "export"`). Pages live in `app/`, shared UI in `src/`, static assets in
+  `public/` (images, fonts, video, `netlify/functions/availability.js`).
+- `netlify.toml` (root): build command and publish dir for Netlify.
+- `scripts/deploy-netlify.mjs`: builds and uploads to Netlify via the API
+  (needs `NETLIFY_AUTH_TOKEN` and `NETLIFY_SITE_ID`). This is how the site has been deployed.
+- `lib/`, `artifacts/api-server` scaffolding: Replit template packages, not used by the site.
+- `virama/`: an older plain-HTML version of the site, kept from the Repl.
 
-Deploy: the site was published by drag-and-drop (no Git link). Uploading this folder to
-Netlify, or linking this repo with publish directory `.` and no build command, reproduces it.
+## Build
+
+```sh
+pnpm install
+pnpm --filter @workspace/virama-site run build   # -> artifacts/virama-site/out
+```
+
+`build` runs `next build` and then inlines critical CSS into the 32 HTML pages.
+
+## Environment
+
+The availability calendar needs `AIRBNB_ICAL_URL` (and the site reads
+`NEXT_PUBLIC_AIRBNB_LISTING_URL`). They were in `.env.local` on Replit and are
+deliberately **not** committed, because this repo is public. Set them in Netlify's
+environment variables.
+
+## History
+
+The first two commits hold built output only (the 28 Oct live Netlify deploy and the
+3 Nov export with new prices). From the third commit on, the repo holds source.
+Large Replit-only folders were left out: `attached_assets/` (165 MB of screenshots,
+not imported by the code), `generated-artifacts/` (old deploy zips), `.next-*` build
+caches and the Repl's 9 GB `.git`.
