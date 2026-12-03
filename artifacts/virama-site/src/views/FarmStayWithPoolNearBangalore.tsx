@@ -17,10 +17,6 @@ import {
 const HERO_IMG = "/images/farm-stay-with-swimming-pool_1773398223138.webp";
 const HERO_MOBILE = "/images/farm-stay-with-swimming-pool_1773398223138-mobile.webp";
 
-const AIRBNB_URL =
-  process.env.NEXT_PUBLIC_AIRBNB_LISTING_URL ||
-  "https://www.airbnb.co.in/rooms/1273768168877249915";
-
 const POOL_FEATURES = [
   { icon: Sun,   title: "24-Hour Access",         desc: "Open all day and all night — no timeslots, no lifeguard schedule." },
   { icon: Waves, title: "Sand-Filtered Pool", desc: "A private sand-filtered pool, open 24 hours." },
@@ -295,7 +291,7 @@ export default function FarmStayWithPoolNearBangalore() {
           </h2>
           <p className="text-gray-500 text-base mb-7">
             Message or call Radha K at <strong>+91 98865 23779</strong> (9 AM–8 PM). Direct booking,
-            no platform fees. Prefer a platform? We&apos;re also on Airbnb.
+            no platform fees.
           </p>
           <div className="flex flex-col sm:flex-row gap-4">
             <a
@@ -315,12 +311,6 @@ export default function FarmStayWithPoolNearBangalore() {
               Call +91 98865 23779
             </a>
           </div>
-          <p className="mt-4 text-sm text-gray-500">
-            Prefer a platform?{" "}
-            <a href={AIRBNB_URL} target="_blank" rel="noopener noreferrer" className="underline hover:text-emerald-700">
-              We&apos;re on Airbnb too
-            </a>
-          </p>
         </div>
       </section>
 

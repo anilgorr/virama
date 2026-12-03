@@ -19,10 +19,6 @@ import {
 const HERO_IMG = "/images/farm-stay-wide-virama.webp";
 const HERO_MOBILE = "/images/farm-stay-wide-virama-mobile.webp";
 
-const AIRBNB_URL =
-  process.env.NEXT_PUBLIC_AIRBNB_LISTING_URL ||
-  "https://www.airbnb.co.in/rooms/1273768168877249915";
-
 const DISTANCES = [
   { from: "MG Road", time: "45 min", km: "32 km" },
   { from: "Whitefield", time: "55 min", km: "38 km" },
@@ -343,9 +339,6 @@ export default function FarmStayNearBangalore() {
               className="inline-flex items-center gap-2 px-8 py-3.5 rounded-lg bg-emerald-700 hover:bg-emerald-800 text-white font-bold text-base transition-all shadow hover:-translate-y-0.5"
             >
               WhatsApp Radha K to Book →
-            </a>
-            <a href={AIRBNB_URL} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-2 px-8 py-3.5 rounded-lg border border-emerald-700 text-emerald-700 hover:bg-emerald-50 font-bold text-base transition-all">
-              Book on Airbnb →
             </a>
           </div>
         </div>

@@ -3,10 +3,6 @@
 import Link from "next/link";
 import { Waves, Flame, TreePine, Moon, Coffee } from "lucide-react";
 
-const AIRBNB_URL =
-  process.env.NEXT_PUBLIC_AIRBNB_LISTING_URL ||
-  "https://www.airbnb.co.in/rooms/1273768168877249915";
-
 const PACE = [
   {
     time: "Morning",
@@ -204,14 +200,6 @@ export default function RelaxingGetaway() {
               className="inline-flex items-center gap-2 px-7 py-3 rounded-lg bg-emerald-700 hover:bg-emerald-800 text-white font-bold text-sm transition-all"
             >
               WhatsApp Radha K →
-            </a>
-            <a
-              href={AIRBNB_URL}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="inline-flex items-center gap-2 px-7 py-3 rounded-lg border border-emerald-700 text-emerald-700 hover:bg-emerald-50 font-bold text-sm transition-all"
-            >
-              Book on Airbnb →
             </a>
           </div>
         </section>

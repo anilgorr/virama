@@ -23,7 +23,6 @@ export const FACTS = {
     phone: "+91 98865 23779",
     phoneE164: "+919886523779",
     waLink: "https://wa.me/919886523779?text=Hi%20Radha%20K%2C%20I%20would%20like%20to%20book%20Virama%20Farm%20Stay",
-    airbnb: "https://www.airbnb.co.in/rooms/1273768168877249915",
     note: "Direct booking — no OTA/platform fees",
   },
 
@@ -68,6 +67,5 @@ export const FACTS = {
   sameAs: [
     "https://www.instagram.com/virama.farmstay/",
     "https://www.facebook.com/virama.farmstay/",
-    "https://www.airbnb.co.in/rooms/1273768168877249915",
   ],
 };

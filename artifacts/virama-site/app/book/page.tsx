@@ -3,7 +3,7 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
   title: "Book Directly | Virama Farm Stay Near Bangalore",
   description:
-    "Book Virama Farm Stay directly with host Radha K on WhatsApp — no platform fees. Check dates, pricing and availability. Also on Airbnb. 45km from Bangalore.",
+    "Book Virama Farm Stay directly with host Radha K on WhatsApp — no platform fees. Check dates, pricing and availability. 45km from Bangalore.",
   alternates: { canonical: "https://virama.in/book" },
   openGraph: {
     title: "Check Availability & Book | Virama Farm Stay Near Bangalore",
@@ -12,10 +12,6 @@ export const metadata: Metadata = {
     type: "website",
   },
 };
-
-const AIRBNB_URL =
-  process.env.NEXT_PUBLIC_AIRBNB_LISTING_URL ||
-  "https://www.airbnb.co.in/rooms/1273768168877249915";
 
 export default function BookPage() {
   return (
@@ -32,7 +28,7 @@ export default function BookPage() {
             <p>
               Virama Farm Stay is booked directly with host Radha K — message or call{" "}
               <a href="tel:+919886523779" className="font-semibold text-primary hover:underline">+91 98865 23779</a>{" "}
-              (9 AM–8 PM) to confirm your dates. Direct bookings have no platform fees. Check-in 1 PM, check-out 11 AM, open 365 days. Virama is also listed on Airbnb.
+              (9 AM–8 PM) to confirm your dates. Direct bookings have no platform fees. Check-in 1 PM, check-out 11 AM, open 365 days.
             </p>
           </div>
         </div>
@@ -57,18 +53,6 @@ export default function BookPage() {
             — Radha K responds personally. No booking fees, no middlemen.
           </p>
 
-          <p className="text-muted-foreground text-xs max-w-md mx-auto pt-1">
-            Prefer a platform?{" "}
-            <a
-              href={AIRBNB_URL}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="underline hover:text-primary"
-            >
-              We&apos;re also on Airbnb
-            </a>
-            {" "}(platform fees apply).
-          </p>
         </div>
       </div>
     </main>
