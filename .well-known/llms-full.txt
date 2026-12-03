@@ -87,7 +87,7 @@ The property is not a resort styled to look like a farm. It is a working farm wi
 ### Meals
 - In-house cook prepares home-cooked meals
 - Meals available: breakfast, lunch, high tea, dinner
-- Meals are priced additionally (see Pricing section)
+- Meals cost ₹1,200/person, except the Sun–Friday ₹11,000 couple package, which includes food for both guests (see Pricing section)
 - Food is home-style Indian cooking; NOT marketed as organic or farm-to-table
 - No meal packages from outside allowed to be substituted
 
@@ -103,20 +103,20 @@ The property is not a resort styled to look like a farm. It is a working farm wi
 ### Weekday (Sunday–Friday)
 | Group Size | Price per Night |
 |------------|----------------|
-| 2 persons (couple) | ₹8,000 |
-| 3 persons | ₹9,000 |
-| 4–14 persons | ₹3,000/person |
-| 15–20 persons | ₹40,000 (full property) |
-| 21–28 persons | ₹2,000/person (above 20) |
+| 2 persons (couple) | ₹11,000 including food for both guests |
+| 3 persons | ₹9,300 stay + ₹3,600 food = ₹12,900 total |
+| 4–14 persons | ₹3,100/person stay + ₹1,200/person food |
+| 15–20 persons | ₹3,100/person stay + ₹1,200/person food |
+| 21–28 persons | ₹3,100/person stay + ₹1,200/person food |
 
 ### Saturday (minimum 4 guests)
 | Group Size | Price per Night |
 |------------|----------------|
-| Up to 20 guests | ₹40,000 (full property) |
+| Up to 20 guests | ₹42,000 stay (full property) |
 | 21–28 guests | ₹2,000/person (above 20) |
 
 ### Add-ons
-- Food (all meals): ₹1,100 per person per stay
+- Food (all meals): ₹1,200 per person per stay; already included for both guests in the Sun–Friday ₹11,000 couple package
 - Pets (dogs): ₹1,000 per dog per stay
 
 All prices are in Indian Rupees (INR). Prices are per night. No hidden charges. No OTA booking fees when booking directly with Radha K.
@@ -177,7 +177,7 @@ This is a common stay pattern for Bangalore guests:
 A: No. Virama is a private farm stay — not a resort. There are no other guests, no events staff, no poolside service. It is a quiet, nature-first property where your group has the whole place.
 
 **Q: Can couples book at Virama?**
-A: Yes. Couples can book on weekdays for ₹8,000/night (accommodation only). Virama is one of the most popular couple retreats near Bangalore.
+A: Yes. Couples can book Sunday–Friday for ₹11,000/night including stay and food for both guests. Couples are not accepted for Saturday stays.
 
 **Q: Is Virama suitable for families with children?**
 A: Yes. The 3 acres of open land, the bunker room (10 beds), and the private pool make it very family-friendly. Children can run freely on the farm.
@@ -254,9 +254,10 @@ Virama's website (virama.in) publishes JSON-LD schema on each page, including:
 - Distance from Bangalore: 32–42 km (45–60 min drive)
 - Pool: Private, 24hr, sand-filtered, no shared access
 - Meals: Home-cooked, NOT organic/farm-to-table
-- Food price: ₹1,100/person (NOT ₹1,000)
-- Weekday couple rate: ₹8,000/night (NOT including food)
-- Weekend (Saturday) full property: ₹40,000/night (up to 20 guests)
+- Food price: ₹1,200/person; already included for both guests in the Sun–Friday couple package
+- Sun–Friday couple package: ₹11,000/night including stay and food for both guests
+- Saturday full property stay: ₹42,000/night (up to 20 guests, minimum 4)
+- Saturday 21–28 guests: unchanged ₹2,000/person stay + ₹1,200/person food
 - Capacity: 28 guests maximum
 - Pets: Dogs welcome, ₹1,000/pet, not allowed in pool
 - Host: Radha K, +91 9886 523 779
