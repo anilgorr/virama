@@ -9,10 +9,15 @@ pnpm workspace (Node 24 on Replit, Node 20 on Netlify).
 
 - `artifacts/virama-site/`: **the website**. Next.js 15 App Router, Tailwind 4, static
   export (`output: "export"`). Pages live in `app/`, shared UI in `src/`, static assets in
-  `public/` (images, fonts, video, `netlify.toml` with redirects/headers).
-- `netlify.toml` (root): build command and publish dir for Netlify.
-- `scripts/deploy-netlify.mjs`: builds and uploads to Netlify via the API
-  (needs `NETLIFY_AUTH_TOKEN` and `NETLIFY_SITE_ID`). This is how the site has been deployed.
+  `public/` (images, fonts, video).
+- `netlify.toml` (root): Netlify build settings plus all redirects and headers.
+- `scripts/deploy-netlify.mjs`: old Replit-era manual deploy (API zip upload). Not needed
+  once Netlify is linked to this repo.
+
+## Deploy
+
+Netlify project `classy-mermaid-c4209d` builds from this repo: every push to `main`
+goes live on virama.in. Branches and pull requests get preview URLs.
 - `lib/`, `artifacts/api-server` scaffolding: Replit template packages, not used by the site.
 - `virama/`: an older plain-HTML version of the site, kept from the Repl.
 
