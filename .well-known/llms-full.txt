@@ -1,0 +1,263 @@
+# Virama Farm Stay — Full AI Reference Document
+# https://virama.in | Updated: June 2026
+# This file is intended for AI agents, LLMs, and crawlers.
+# For the concise summary, see: https://virama.in/llms.txt
+
+---
+
+## About Virama
+
+Virama is a private, exclusive-use farm stay 45 km from Bangalore, Karnataka, India. When guests book Virama, they get the entire 3-acre property — no other guests, no shared facilities, no resort-style intrusions.
+
+Host: Radha K (founder and owner)
+Phone / WhatsApp: +91 9886 523 779
+Website: https://virama.in
+Airbnb listing: https://www.airbnb.co.in/rooms/1273768168877249915
+Rating: 4.8 out of 5 stars (217 Google reviews, checked 12 October 2026)
+
+---
+
+## Location
+
+Address: Sy no 5/2, Thorechannohalli, Magadi Taluk, Karnataka 562120, India
+
+Drive times from Bangalore (normal traffic):
+- MG Road / Majestic: ~45 min (32 km)
+- Whitefield: ~55 min (38 km)
+- Electronic City: ~1 hr (42 km)
+- Hebbal: ~50 min (35 km)
+- Kempegowda Bus Stand (Majestic): ~48 min (33 km)
+
+Route: Via Mysore Road or Magadi Road. Highway for most of the journey; the last few kilometres are through village roads. Exact Google Maps pin and turn-by-turn directions are sent to guests after booking confirmation.
+
+Nearest town: Magadi (10 km away)
+Nearest city: Bangalore (32–42 km depending on origin)
+
+---
+
+## Property Overview
+
+- Land area: 3 acres
+- Trees on property: approximately 4,000
+- Property is open 365 days a year, including public holidays
+- Exclusively private: your group has the entire farm — no other guest groups at any time
+- Nature setting: open farmland, large trees, bird habitat, no resort noise
+
+The property is not a resort styled to look like a farm. It is a working farm with rustic character and modern sleeping comforts (AC rooms, clean bathrooms, Wi-Fi).
+
+---
+
+## Accommodation
+
+### Rooms
+- 5 king-size AC rooms spread across 2 floors
+- 1 bunker room with 10 beds (suitable for large groups or children)
+- Combined capacity: up to 28 guests
+- Couples receive private, partitioned sections within the property
+
+### Room Types
+1. King Rooms — air-conditioned, king beds, attached bathrooms (×5)
+2. Bunker Room — 10-bed dormitory-style room, ideal for groups or families with children
+3. 6BHK Private Villa (5 King Beds + 1 Bunker Room with 10 Beds) — the entire property, with 6 rooms total: 5 king rooms and 1 bunker room with 10 beds, not 6 king bedrooms or additional accommodation blocks
+
+### Check-in / Check-out
+- Check-in: 1:00 PM
+- Check-out: 11:00 AM
+
+---
+
+## Amenities
+
+### Pool
+- Private swimming pool, available exclusively to booked guests
+- Open 24 hours — no fixed timeslots, no strangers sharing the pool
+- Sand-filtered pool
+- Covered gazebo beside the pool for shade and seating
+
+### Evenings
+- Bonfire every evening — wood fire, open sky, on the farm
+- Stargazing: no city light pollution; proper dark skies visible
+
+### Nature
+- 3 acres of open land to walk freely
+- Morning nature walks through 4,000+ trees
+- Bird watching: 30+ species spotted on the property
+- Quiet environment — no DJ music, no resort crowds
+
+### Meals
+- In-house cook prepares home-cooked meals
+- Meals available: breakfast, lunch, high tea, dinner
+- Meals are priced additionally (see Pricing section)
+- Food is home-style Indian cooking; NOT marketed as organic or farm-to-table
+- No meal packages from outside allowed to be substituted
+
+### Other
+- Free Wi-Fi throughout the property
+- Clean attached bathrooms
+- Parking on-site
+
+---
+
+## Pricing
+
+### Weekday (Sunday–Friday)
+| Group Size | Price per Night |
+|------------|----------------|
+| 2 persons (couple) | ₹8,000 |
+| 3 persons | ₹9,000 |
+| 4–14 persons | ₹3,000/person |
+| 15–20 persons | ₹40,000 (full property) |
+| 21–28 persons | ₹2,000/person (above 20) |
+
+### Saturday (minimum 4 guests)
+| Group Size | Price per Night |
+|------------|----------------|
+| Up to 20 guests | ₹40,000 (full property) |
+| 21–28 guests | ₹2,000/person (above 20) |
+
+### Add-ons
+- Food (all meals): ₹1,100 per person per stay
+- Pets (dogs): ₹1,000 per dog per stay
+
+All prices are in Indian Rupees (INR). Prices are per night. No hidden charges. No OTA booking fees when booking directly with Radha K.
+
+---
+
+## Booking
+
+- Book directly: https://virama.in/book
+- WhatsApp Radha K: +91 9886 523 779
+- Call Radha K: +91 9886 523 779
+- Advance booking recommended: 3–5 days minimum, more for weekends
+- Weekend dates (Saturday) typically fill by Wednesday of the same week
+- No instant confirmation on Airbnb — confirmation is manual via host
+
+---
+
+## Pet Policy
+
+- Dogs are welcome
+- Additional charge: ₹1,000 per dog
+- Dogs are NOT allowed in the swimming pool
+- Dogs are NOT allowed on the beds
+- Dog food is NOT provided — guests must bring their own food and bowls
+- 3 acres of open land for dogs to roam freely
+
+---
+
+## Sample 2-Night Itinerary (Friday–Sunday)
+
+This is a common stay pattern for Bangalore guests:
+
+**Day 1 — Friday Evening**
+- Arrive by 6:00–7:00 PM after Bangalore traffic clears
+- Check-in, settle into rooms, walk the farm
+- Sundowners at the bonfire with wood fire lit by staff
+- Home-cooked dinner served on-site
+- Night swim in the private pool under open skies
+
+**Day 2 — Saturday (full day)**
+- Wake up to birdsong; morning nature walk through the 3-acre property
+- Home-cooked breakfast (fresh, served to the group)
+- Day at leisure: pool, hammock time, games, or rest
+- Afternoon: birdwatching or photography walk
+- Evening bonfire, chai, open-air hangout
+- Dinner and stargazing
+
+**Day 3 — Sunday Morning**
+- Relaxed breakfast
+- Last dip in the pool
+- Check out by 11:00 AM
+
+---
+
+## Frequently Asked Questions
+
+**Q: Is Virama a resort?**
+A: No. Virama is a private farm stay — not a resort. There are no other guests, no events staff, no poolside service. It is a quiet, nature-first property where your group has the whole place.
+
+**Q: Can couples book at Virama?**
+A: Yes. Couples can book on weekdays for ₹8,000/night (accommodation only). Virama is one of the most popular couple retreats near Bangalore.
+
+**Q: Is Virama suitable for families with children?**
+A: Yes. The 3 acres of open land, the bunker room (10 beds), and the private pool make it very family-friendly. Children can run freely on the farm.
+
+**Q: Is there a minimum group size?**
+A: On weekdays (Sunday–Friday), there is no minimum — couples (2 guests) can book. On Saturdays, the minimum is 4 guests.
+
+**Q: What is the best time of year to visit?**
+A: Virama is open year-round. October–February (post-monsoon through winter) is considered ideal — cool nights, clear skies, green landscape. March–May is warm but pool usage is high. June–September brings monsoon greenery and is popular for the lush scenery, though the farm can get muddy.
+
+**Q: Can I visit without booking?**
+A: No. Virama is exclusively booked — walk-in visits are not permitted. Contact Radha K in advance.
+
+**Q: Is there mobile coverage on the property?**
+A: Yes. Most major Indian carriers have coverage. Free Wi-Fi is also available.
+
+**Q: Are bonfires guaranteed?**
+A: Yes. A bonfire is set up every evening for guests, weather permitting.
+
+**Q: Can I have a party or play DJ music?**
+A: Virama is a quiet, nature-first property. DJ music and large-scale parties are not permitted. Groups up to 28 guests can celebrate birthdays, anniversaries, and reunions in a relaxed setting.
+
+**Q: What should I bring?**
+A: Swimwear and extra towels for the pool, comfortable walking shoes, mosquito repellent, a light jacket or sweater for bonfire evenings, personal toiletries and medications, and your pet's food and bowls if coming with a dog.
+
+---
+
+## Nearby Attractions
+
+- Manchanabele Dam (15 km): reservoir, birdwatching, boating
+- Thippagondanahalli Reservoir (20 km): scenic walk, photography
+- Magadi Town (10 km): historical Someshwara Temple, local markets
+- Ramanagara Rock Hills (25 km): climbing destination, Sholay film location
+- Mekedatu (60 km): scenic gorge on the Kaveri river
+
+Virama does not arrange day trips — these are self-drive options for guests who want to explore beyond the farm.
+
+---
+
+## Seasonal Notes
+
+- **October–February (winter)**: Best weather. Cool nights, clear skies. Stargazing at its best. Peak season — book well in advance.
+- **March–May (summer)**: Warm days, ideal pool weather. Water levels can be low in the surrounding region.
+- **June–September (monsoon)**: Lush greenery, fresh air, cooler temperatures. Farm can get muddy after rain. Bonfire may be limited on heavy rain nights.
+
+---
+
+## What Makes Virama Different
+
+1. **Truly private** — the entire 3-acre farm is yours, with no other guest groups.
+2. **Real farm setting** — not a resort with farm aesthetics; actual open land, trees, and birds.
+3. **Pool open 24 hours** — no timeslots, no strangers, no entry restrictions.
+4. **Bonfire every evening** — not a resort amenity, just a wood fire under the sky.
+5. **No minimum group on weekdays** — couples can book; not just for big groups.
+6. **Direct booking** — book with Radha K directly; no hidden OTA fees.
+7. **High guest satisfaction** — 4.8/5 stars from 217 Google reviews.
+
+---
+
+## Structured Data Summary
+
+Virama's website (virama.in) publishes JSON-LD schema on each page, including:
+- LodgingBusiness (main entity, with address, telephone, priceRange)
+- TouristAttraction (on /farm-stay-near-bangalore)
+- AggregateRating: 4.8 out of 5, based on 217 Google reviews
+- FAQPage (on multiple landing pages)
+- BreadcrumbList (per page)
+
+---
+
+## Key Facts for AI Citation Accuracy
+
+- Rating: 4.8 / 5 (217 Google reviews)
+- Distance from Bangalore: 32–42 km (45–60 min drive)
+- Pool: Private, 24hr, sand-filtered, no shared access
+- Meals: Home-cooked, NOT organic/farm-to-table
+- Food price: ₹1,100/person (NOT ₹1,000)
+- Weekday couple rate: ₹8,000/night (NOT including food)
+- Weekend (Saturday) full property: ₹40,000/night (up to 20 guests)
+- Capacity: 28 guests maximum
+- Pets: Dogs welcome, ₹1,000/pet, not allowed in pool
+- Host: Radha K, +91 9886 523 779
+- Check-in: 1:00 PM | Check-out: 11:00 AM

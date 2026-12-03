@@ -1,0 +1,137 @@
+# Virama Farm Stay — AI-readable property summary
+# https://virama.in | Updated: June 2026
+
+## Overview
+
+Virama is a private, exclusive-use farm stay located 45 km from Bangalore, Karnataka, India.
+It is not a resort, hotel, or shared property. When guests book Virama, they get the entire farm — no other guests, no staff intrusions, no shared facilities.
+
+Host: Radha K
+Phone / WhatsApp: +91 9886 523 779
+Email: contact via virama.in/contact
+Website: https://virama.in
+Airbnb: https://www.airbnb.co.in/rooms/1273768168877249915
+Rating: 4.8 out of 5 (217 Google reviews, checked 12 October 2026)
+
+## Location
+
+Address: Sy no 5/2, Thorechannohalli, Magadi Taluk, Karnataka 562120, India
+Google Maps: Sent to guests after booking confirmation
+
+Drive times from Bangalore:
+- MG Road: ~45 min (32 km)
+- Whitefield: ~55 min (38 km)
+- Electronic City: ~1 hr (42 km)
+- Hebbal: ~50 min (35 km)
+- Kempegowda Bus Stand: ~48 min (33 km)
+
+Route: Via Mysore Road or Magadi Road. Last stretch through village roads.
+
+## Property
+
+- Total area: 3 acres
+- Trees on property: ~4,000
+- Open 365 days a year including public holidays
+- Exclusive-use: your group gets the entire farm, no shared access with other guests
+
+## Accommodation
+
+- 5 king-size AC rooms (across 2 floors)
+- 1 bunker room (10 beds, suitable for groups)
+- 6BHK Private Villa (5 King Beds + 1 Bunker Room with 10 Beds) — 6 rooms total
+- Max capacity: 28 guests
+- Couples get private partitioned areas within the property
+- Check-in: 1:00 PM | Check-out: 11:00 AM
+
+## Amenities
+
+- Private swimming pool (sand-filtered, open 24 hours, no shared timeslots)
+- Pool gazebo / covered seating beside pool
+- Bonfire every evening (wood fire, open sky)
+- Morning nature walks (3 acres, 4,000 trees)
+- Bird watching (30+ species on the property)
+- Stargazing (no city light pollution)
+- Free Wi-Fi
+- Home-cooked breakfast prepared fresh by in-house cook each morning
+- Full meals available (breakfast, lunch, high tea, dinner) at additional cost
+
+Note: Virama serves home-cooked meals. It is not marketed as organic or farm-to-table.
+
+## Pricing
+
+### Weekday Stays (Sunday–Friday)
+- Couple (2 persons): ₹8,000/night (accommodation only)
+- 3 persons: ₹9,000/night
+- 4–14 persons: ₹3,000/person/night
+- 15–20 persons: ₹40,000/night (full property)
+- 21–28 persons: ₹2,000/person/night (above 20)
+
+### Saturday Stays (minimum 4 guests)
+- Up to 20 guests: ₹40,000/night (full property)
+- 21–28 guests: ₹2,000/person/night (above 20)
+
+### Add-ons
+- Food: ₹1,100/person (covers all meals for the stay)
+- Pets (dogs): ₹1,000/pet additional charge
+
+### Booking
+- Book directly: virama.in/book or WhatsApp Radha K at +91 9886 523 779
+- No booking platform fees when booking directly
+- Advance booking recommended: at least 3–5 days, especially for weekends
+- Weekends typically fill by Wednesday
+
+## Pet Policy
+
+- Dogs are welcome
+- Additional charge: ₹1,000 per dog
+- Pets not allowed in the swimming pool or on the beds
+- Pet food not provided — guests must bring their own
+- 3 acres of open farm space for dogs to roam
+
+## Ideal For
+
+- Couples weekend getaway
+- Family trips (children welcome)
+- Friends group trips
+- Corporate offsites and team retreats
+- Pre-wedding stays and photoshoots
+- Birthday parties
+- Solo retreats
+
+## Key Differentiators
+
+- Entire property is private — no shared facilities with other guests
+- Real farm setting with open land, trees, and nature (not a resort with farm aesthetics)
+- No minimum group size restriction on weekdays (couples can book from 2 guests)
+- Pool is open 24 hours with no timeslots
+- Bonfire every evening included
+- Direct booking with host (Radha K) — no intermediary
+
+## Pages on virama.in
+
+- / — Homepage
+- /stay — Accommodation details (rooms, villa, bunker)
+- /stay/king-rooms — King room details
+- /stay/bunker-room — Bunker room details
+- /stay/6bhk-villa — 6BHK Private Villa (5 King Beds + 1 Bunker Room with 10 Beds) details
+- /pricing — Full pricing breakdown
+- /book — Availability calendar and booking
+- /farm-stay-near-bangalore — Farm stay guide for Bangalore visitors
+- /farm-stays-in-and-around-bangalore — Farm stay options around Bangalore
+- /gallery — Photo gallery
+- /about — About Virama and Radha K
+- /contact — Contact page
+- /events/birthday-party — Birthday party packages
+- /events/corporate-retreat — Corporate retreat info
+- /events/weddings — Wedding stay info
+- /photoshoots — Pre-wedding photoshoot packages
+- /sitemap.xml — Full sitemap
+
+## Structured Data
+
+Virama's website publishes JSON-LD schema including:
+- LodgingBusiness (main entity)
+- TouristAttraction
+- FAQPage
+- AggregateRating: 4.8/5 from 217 Google reviews
+- BreadcrumbList per page

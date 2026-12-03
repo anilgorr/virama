@@ -1,0 +1,112 @@
+User-agent: *
+Allow: /
+
+# Block server internals and legacy WordPress junk
+Disallow: /api/
+Disallow: /_next/
+Allow: /tag/prices/
+Allow: /tag/prices
+Disallow: /tag/
+Disallow: /author/
+Disallow: /category/
+Disallow: /project/
+Disallow: /team/
+Disallow: /room-type/
+Disallow: /testimonials/
+Disallow: /blog-with-sidebar/
+Disallow: /home-updated/
+Disallow: /cancellation-policy
+Disallow: /privacy-policy
+Disallow: /cgi-bin/
+Disallow: /wp-admin/
+Disallow: /wp-login.php
+Disallow: /404
+Disallow: /desktop-audit
+
+# Block query string variants (no-cache, etc.)
+Disallow: /*?*
+
+# Google
+User-agent: Googlebot
+Allow: /
+Disallow: /api/
+Disallow: /_next/
+Allow: /tag/prices/
+Allow: /tag/prices
+Disallow: /tag/
+Disallow: /author/
+Disallow: /category/
+Disallow: /project/
+Disallow: /team/
+Disallow: /room-type/
+Disallow: /testimonials/
+Disallow: /blog-with-sidebar/
+Disallow: /home-updated/
+Disallow: /*?*
+
+# Google AI
+User-agent: Google-Extended
+Allow: /
+
+# OpenAI / ChatGPT
+User-agent: GPTBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+# Anthropic / Claude
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-Web
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+# Perplexity
+User-agent: PerplexityBot
+Allow: /
+
+# Meta / Llama
+User-agent: Meta-ExternalAgent
+Allow: /
+
+User-agent: Meta-ExternalFetcher
+Allow: /
+
+# Microsoft / Copilot
+User-agent: Bingbot
+Allow: /
+
+User-agent: msnbot
+Allow: /
+
+# Apple
+User-agent: Applebot
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+# Common
+User-agent: Bytespider
+Allow: /
+
+User-agent: Diffbot
+Allow: /
+
+User-agent: YouBot
+Allow: /
+
+Sitemap: https://virama.in/sitemap.xml
+
+# Content Signals — AI content usage preferences (contentsignals.org)
+# search=yes: index and surface in search results
+# ai-input=yes: use content to answer user queries in AI assistants
+# ai-train=no: do not use content to train AI models
+Content-Signal: search=yes, ai-input=yes, ai-train=no
