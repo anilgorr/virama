@@ -10,7 +10,6 @@ Host: Radha K
 Phone / WhatsApp: +91 9886 523 779
 Email: contact via virama.in/contact
 Website: https://virama.in
-Airbnb: https://www.airbnb.co.in/rooms/1273768168877249915
 Rating: 4.8 out of 5 (217 Google reviews, checked 12 October 2026)
 
 ## Location
@@ -115,7 +114,7 @@ Note: Virama serves home-cooked meals. It is not marketed as organic or farm-to-
 - /stay/bunker-room — Bunker room details
 - /stay/6bhk-villa — 6BHK Private Villa (5 King Beds + 1 Bunker Room with 10 Beds) details
 - /pricing — Full pricing breakdown
-- /book — Availability calendar and booking
+- /book — Booking (WhatsApp / phone)
 - /farm-stay-near-bangalore — Farm stay guide for Bangalore visitors
 - /farm-stays-in-and-around-bangalore — Farm stay options around Bangalore
 - /gallery — Photo gallery

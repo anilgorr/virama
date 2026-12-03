@@ -82,10 +82,6 @@ const QA = [
     q: "What is the cancellation policy?",
     a: "A 50% advance payment is required to confirm your booking. For specific cancellation and refund terms, contact host Radha K on WhatsApp before booking.",
   },
-  {
-    q: "Is Virama listed on Airbnb?",
-    a: "Yes. Virama Farm Stay is also listed on Airbnb. However, direct booking with Radha K on WhatsApp or phone has no platform fees and allows direct communication about dates, group size and requirements.",
-  },
 ];
 
 export default function WhyVirama() {

@@ -66,7 +66,7 @@ const FAQ_SCHEMA = {
       name: "How do I book Virama Farm Stay?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Call or WhatsApp host Radha K at +91 98865 23779. Direct booking — no platform fees. A 50% advance confirms your booking; balance on arrival. Also listed on Airbnb if you prefer a platform.",
+        text: "Call or WhatsApp host Radha K at +91 98865 23779. Direct booking — no platform fees. A 50% advance confirms your booking; balance on arrival.",
       },
     },
     {

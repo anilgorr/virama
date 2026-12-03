@@ -72,7 +72,6 @@ const BUSINESS_SCHEMA = {
   sameAs: [
     "https://www.instagram.com/virama.farmstay/",
     "https://www.facebook.com/virama.farmstay/",
-    "https://www.airbnb.co.in/rooms/1273768168877249915",
   ],
 };
 

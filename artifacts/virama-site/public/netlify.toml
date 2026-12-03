@@ -1,10 +1,6 @@
 # Virama Farm Stay — Netlify configuration
 # Next.js static export — individual .html files are served per route
 
-[functions]
-  directory = "netlify/functions"
-  node_bundler = "esbuild"
-
 # ─────────────────────────────────────────────────────────────────────────────
 # WWW → NON-WWW REDIRECT — Must be first so it runs before all other rules
 # ─────────────────────────────────────────────────────────────────────────────

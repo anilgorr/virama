@@ -2,25 +2,18 @@
   "$schema": "https://agentskills.io/schema/v0.2.0/index.json",
   "skills": [
     {
-      "name": "virama-availability-check",
-      "type": "api",
-      "description": "Check which dates at Virama Farm Stay are booked or available. Returns blocked date ranges from the live Airbnb calendar. No auth required.",
-      "url": "https://virama.in/.well-known/agent-skills/availability-api.md",
-      "sha256": "012e30ce2201597d6a2ce5966fea3962abaeaaa96f9aa7c5bd72c7568371f6ff"
-    },
-    {
       "name": "virama-property-summary",
       "type": "context",
       "description": "Concise plain-text summary of Virama Farm Stay: location, pricing, amenities, booking contact, and key facts for accurate AI citation.",
       "url": "https://virama.in/llms.txt",
-      "sha256": "bfadba3ee374ae93b0dc6a79437059ab810ece0be2ab9dd68baf8ad6da68bbc5"
+      "sha256": "43de8acd83112a227a454fe80e764e1ad261d770b299b645525a1e99f1fdfe6c"
     },
     {
       "name": "virama-property-full-reference",
       "type": "context",
       "description": "Comprehensive AI reference document for Virama Farm Stay: full pricing tables, sample itinerary, FAQ, seasonal notes, nearby attractions, and citation-accuracy fact sheet.",
       "url": "https://virama.in/.well-known/llms-full.txt",
-      "sha256": "b4dce58e8a0be11a27e95b70b63a9aa560f9dc546deea0d3089bd7b47b7048c7"
+      "sha256": "f02806af469114cb4e3c48c129f36b4ee54aaa43335aea0b647feef3115c55c6"
     }
   ]
 }
