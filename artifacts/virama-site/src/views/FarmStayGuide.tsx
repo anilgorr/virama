@@ -419,7 +419,7 @@ export default function FarmStayGuide() {
                       ["Couples", "₹11,000 for 2 including stay and food (Sun–Friday). Private, quiet, no shared spaces."],
                       ["Corporate teams", "Rope activity team-building, foosball, outdoor projector for presentations or movie nights."],
                       ["Birthday parties", "Full property exclusive on Sat–Sunday. 3 acres, bonfire, projector, pool — no venue hire needed."],
-                      ["Pet owners", "3 acres of open space. Dogs roam freely. ₹1,000 per pet; not in the pool or on beds."],
+                      ["Pet owners", "3 acres of open space where dogs can roam freely at no extra charge. The only pet fee is ₹1,000 per pet for the stay; pets stay out of the pool and off the beds."],
                       ["Photographers / content creators", "Natural light, lush farm backdrops, pool reflections, golden-hour paths through trees."],
                     ].map(([group, why], i) => (
                       <tr key={group} className={i % 2 === 0 ? "bg-card" : "bg-background"}>
