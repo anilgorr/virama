@@ -16,12 +16,12 @@ export const PAGE_METADATA: Record<string, Metadata> = {
   },
 
   farmhouseStayInBangalore: {
-    title: "Private Farmhouse Stay Near Bangalore | Pool, AC Rooms & Meals | Virama",
+    title: "Rooms at Virama | 5 AC King Rooms + 10-Bed Bunker, Sleeps 28",
     description:
       "Exclusive private property 45km from Bangalore. 24hr pool, AC king rooms, home-cooked meals & bonfire every evening. Sleeps up to 28. Book directly — no OTA fees.",
     alternates: { canonical: "https://virama.in/stay" },
     openGraph: {
-      title: "Private Farmhouse Stay Near Bangalore | Pool, AC Rooms & Meals | Virama",
+      title: "Rooms at Virama | 5 AC King Rooms + 10-Bed Bunker, Sleeps 28",
       description:
         "Exclusive private property 45km from Bangalore. 24hr pool, AC king rooms, home-cooked meals & bonfire every evening. Sleeps up to 28. Book directly — no OTA fees.",
       url: "https://virama.in/stay",

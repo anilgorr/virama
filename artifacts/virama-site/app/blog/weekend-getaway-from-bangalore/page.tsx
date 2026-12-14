@@ -40,12 +40,12 @@ const SCHEMA = [
 ];
 
 export const metadata: Metadata = {
-  title: "Weekend Getaway from Bangalore — Farm Stay Guide for 2025",
+  title: "Weekend Getaway from Bangalore — A 2-Day Farm Itinerary",
   description:
     "The perfect weekend getaway from Bangalore is just 45km away. Virama Farm Stay offers AC rooms, 24hr pool, bonfire, home-cooked meals and 3 acres of nature.",
   alternates: { canonical: "https://virama.in/blog/weekend-getaway-from-bangalore" },
   openGraph: {
-    title: "Weekend Getaway from Bangalore — Farm Stay Guide for 2025 | Virama",
+    title: "Weekend Getaway from Bangalore — A 2-Day Farm Itinerary | Virama",
     description: "AC rooms, 24hr pool, bonfire, home-cooked meals and 3 acres of nature — 45km from Bangalore.",
     url: "https://virama.in/blog/weekend-getaway-from-bangalore",
     type: "article",

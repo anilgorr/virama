@@ -154,19 +154,19 @@ const FAQS = [
 
 const PAA = [
   {
-    q: "Is there a farm stay near Bangalore with a 24hr pool?",
+    q: "Is Virama's pool open at night?",
     a: "Yes. Virama Farm Stay in Magadi Taluk, 45km from Bangalore, has a 24-hour sand-filtered private pool with a gazebo. Rated 4.8★ by 221 guests.",
   },
   {
-    q: "What is the best farm stay near Bangalore for large groups?",
+    q: "How many people can stay at Virama, and what does a group Saturday cost?",
     a: "Virama accommodates up to 28 guests with rope activities, foosball, badminton, bonfire and outdoor projector. Saturday stay is ₹42,000 for up to 20 guests (minimum 4); 21–28 guests remain ₹2,000/person stay. Saturday food is additional at ₹1,200/person.",
   },
   {
-    q: "Which farm stays near Bangalore are pet friendly?",
+    q: "Can we bring our dog?",
     a: "Virama Farm Stay is pet friendly. ₹1,000 per pet. Pets are not allowed in the swimming pool or on the beds. Please bring your own pet food.",
   },
   {
-    q: "What activities are at farm stays near Bangalore?",
+    q: "What is there to do at Virama for two days?",
     a: "At Virama: 24hr sand-filtered pool, complimentary bonfire, outdoor projector, 5 rope activities, foosball, badminton, nature walk among 4,000 trees, yoga spaces.",
   },
 ];
@@ -231,7 +231,7 @@ export default function Home() {
           </div>
 
           <h1 className="hero-up-1 text-4xl sm:text-6xl md:text-8xl font-display font-bold text-white mb-4 sm:mb-6 leading-tight drop-shadow-lg">
-            The <span className="text-accent italic font-light">Real</span> Farm Stay<br />Near Bangalore
+            Your Own <span className="text-accent italic font-light">Private</span> Farm,<br />An Hour from Bangalore
           </h1>
 
           <p className="hero-up-2 text-sm sm:text-lg md:text-xl text-white/90 max-w-3xl mb-10 font-medium px-2 sm:px-0">
@@ -675,7 +675,7 @@ export default function Home() {
             <div>
               <FadeIn className="mb-10">
                 <h2 className="text-4xl font-display font-bold text-primary mb-3">People Also Ask</h2>
-                <p className="text-muted-foreground">Common questions about farm stays near Bangalore</p>
+                <p className="text-muted-foreground">Comparing options? Read our <Link href="/farm-stay-near-bangalore" className="underline hover:text-primary transition-colors">guide to choosing a farm stay near Bangalore</Link>.</p>
               </FadeIn>
               <div className="space-y-6">
                 {PAA.map((item, i) => (
@@ -701,7 +701,7 @@ export default function Home() {
           </FadeIn>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
             {[
-              { label: "Farm Stay Guide", slug: "/farm-stay-near-bangalore", tag: "Farm Stay Guide", blurb: "Everything about staying at Virama — rooms, pricing, food, activities and recent guest reviews." },
+              { label: "Farm Stay Near Bangalore", slug: "/farm-stay-near-bangalore", tag: "Farm Stay Guide", blurb: "Drive time, prices, rooms, food, activities — rooms, pricing, food, activities and recent guest reviews." },
               { label: "Weekend Getaway", slug: "/blog/weekend-getaway-from-bangalore", tag: "Weekend Guide", blurb: "Why 45km from Bangalore feels worlds away — the best farm weekend itinerary from Friday evening." },
               { label: "Corporate Outing", slug: "/blog/corporate-outing-near-bangalore", tag: "Corporate Guide", blurb: "Full 2-day offsite plan, team-building activities, projector setup and per-person pricing." },
               { label: "Birthday Party", slug: "/blog/birthday-party-near-bangalore", tag: "Events Guide", blurb: "Farm birthday venues near Bangalore — decoration checklist, timeline and complete pricing table." },
