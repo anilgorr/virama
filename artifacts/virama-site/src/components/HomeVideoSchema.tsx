@@ -5,7 +5,7 @@ import { usePathname } from "next/navigation";
 const VIDEO_SCHEMA = {
   "@context": "https://schema.org",
   "@type": "VideoObject",
-  name: "Virama Farm Stay Near Bangalore – 30 Second Tour",
+  name: "Virama Farm Stay – 30 Second Tour",
   description: "A 30-second tour of Virama, a farm stay near Bangalore, 45 km from the city in Magadi Taluk: private pool, boho rooms, garden swings, home-cooked meals and bonfire nights.",
   thumbnailUrl: "https://virama.in/videos/farm-stay-near-bangalore-virama-poster.jpg",
   uploadDate: "2026-10-12T22:30:00+05:30",

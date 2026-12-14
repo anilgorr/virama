@@ -8,13 +8,12 @@ import { HomeVideoSchema } from "@/components/HomeVideoSchema";
 export const metadata: Metadata = {
   metadataBase: new URL("https://virama.in"),
   title: {
-    default: "Farm Stay Near Bangalore | Virama Farm Stay | Pool, Meals & Bonfire",
+    default: "Virama Farm Stay, Magadi | Private 3-Acre Farm with 24hr Pool for up to 28",
     template: "%s | Virama Farm Stay",
   },
   description:
-    "Virama Farm Stay near Bangalore — up to 28 guests, 24hr sand-filtered pool, AC rooms, South & North Indian meals, complimentary bonfire, rope activities & outdoor projector. 45km from Bangalore. Book with Radha K.",
+    "Virama is a private 3-acre farm in Magadi for up to 28 guests, 24hr sand-filtered pool, AC rooms, South & North Indian meals, complimentary bonfire, rope activities & outdoor projector. 45km from Bangalore. Book with Radha K.",
   keywords: [
-    "farm stay near Bangalore",
     "Virama farm stay",
     "farm stay Bangalore",
     "private farm stay Karnataka",
@@ -34,14 +33,14 @@ export const metadata: Metadata = {
     locale: "en_IN",
     siteName: "Virama Farm Stay",
     url: "https://virama.in",
-    title: "Farm Stay Near Bangalore | Virama Farm Stay | Pool, Meals & Bonfire",
+    title: "Virama Farm Stay, Magadi | Private 3-Acre Farm with 24hr Pool for up to 28",
     description:
-      "Virama Farm Stay near Bangalore — up to 28 guests, 24hr sand-filtered pool, AC rooms, South & North Indian meals, complimentary bonfire, rope activities & outdoor projector. 45km from Bangalore.",
+      "Virama is a private 3-acre farm in Magadi for up to 28 guests, 24hr sand-filtered pool, AC rooms, South & North Indian meals, complimentary bonfire, rope activities & outdoor projector. 45km from Bangalore.",
     images: [{ url: "/images/og-virama-farm-stay.jpg", width: 1200, height: 630, alt: "Virama Farm Stay near Bangalore" }],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Farm Stay Near Bangalore | Virama Farm Stay",
+    title: "Virama Farm Stay, Magadi | Private Farm with 24hr Pool",
     description: "Private farm stay 45km from Bangalore — pool, bonfire, meals, 3 acres. Book directly with Radha K.",
     images: ["/images/og-virama-farm-stay.jpg"],
   },

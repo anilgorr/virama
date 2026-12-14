@@ -89,12 +89,12 @@ const FAQ_SCHEMA = {
 };
 
 export const metadata: Metadata = {
-  title: "Farm Stay Near Bangalore | Virama Farm Stay | Pool, Meals & Bonfire",
+  title: "Virama Farm Stay, Magadi | Private 3-Acre Farm with 24hr Pool for up to 28",
   description:
-    "Virama Farm Stay near Bangalore — up to 28 guests, 24hr sand-filtered pool, AC rooms, South & North Indian meals, complimentary bonfire, rope activities & outdoor projector. 45km from Bangalore. Book with Radha K.",
+    "Virama is a private 3-acre farm in Magadi for up to 28 guests, 24hr sand-filtered pool, AC rooms, South & North Indian meals, complimentary bonfire, rope activities & outdoor projector. 45km from Bangalore. Book with Radha K.",
   alternates: { canonical: "https://virama.in" },
   openGraph: {
-    title: "Farm Stay Near Bangalore | Virama Farm Stay | Pool, Meals & Bonfire",
+    title: "Virama Farm Stay, Magadi | Private 3-Acre Farm with 24hr Pool for up to 28",
     description: "Private 3-acre farm stay 45km from Bangalore. Pool, bonfire, home-cooked meals. 4.8★ · 221 reviews. Book directly with Radha K.",
     url: "https://virama.in",
     type: "website",

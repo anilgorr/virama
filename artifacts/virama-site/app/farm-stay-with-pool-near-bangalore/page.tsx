@@ -71,12 +71,12 @@ const PAGE_SCHEMA = {
 };
 
 export const metadata: Metadata = {
-  title: "Farm Stay Near Bangalore With a Pool | Virama — Private 24hr Pool",
+  title: "Farm Stay with a Private 24hr Pool, 45 km from Bangalore",
   description:
     "Virama Farm Stay has a private 24-hour sand-filtered pool, 45km from Bangalore. No timeslots, no sharing — the whole pool is yours. 4.8★, 221 reviews. Book direct.",
   alternates: { canonical: "https://virama.in/farm-stay-with-pool-near-bangalore" },
   openGraph: {
-    title: "Farm Stay Near Bangalore With a Pool | Virama Farm Stay",
+    title: "Farm Stay with a Private 24hr Pool, 45 km from Bangalore",
     description:
       "Private 24hr pool, 45km from Bangalore. Sun–Friday couple ₹11,000 including food for 2. Saturday stay ₹42,000 up to 20 guests + food. 4.8★ · 221 reviews.",
     url: "https://virama.in/farm-stay-with-pool-near-bangalore",

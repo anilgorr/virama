@@ -55,7 +55,7 @@ export function HomeVideo() {
       className="bg-background px-4 py-16 sm:px-6 sm:py-20 lg:px-8">
       <div className="mx-auto max-w-4xl text-center">
         <h2 id="virama-video-heading" className="font-display text-3xl font-bold text-primary sm:text-4xl">
-          See the farm stay near Bangalore in 30 seconds
+          See Virama in 30 seconds
         </h2>
         <p className="mx-auto mb-8 mt-4 max-w-2xl leading-relaxed text-muted-foreground">
           Private pool, boho rooms, swings, home-cooked meals and bonfire nights, 45 km from Bangalore in Magadi.
@@ -71,7 +71,7 @@ export function HomeVideo() {
           playsInline
           loop
           preload="none"
-          title="Virama farm stay near Bangalore – 30 second tour"
+          title="Virama farm stay – 30 second tour"
           aria-label="Video tour of Virama farm stay near Bangalore: private pool, boho rooms, swings and bonfire"
           className="mx-auto block w-full max-w-[380px] rounded-2xl bg-black"
           style={{ aspectRatio: "9 / 16" }}

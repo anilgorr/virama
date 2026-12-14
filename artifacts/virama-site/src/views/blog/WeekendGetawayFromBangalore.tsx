@@ -179,7 +179,7 @@ export default function WeekendGetawayFromBangalore() {
             Weekend Getaway Guide
           </span>
           <h1 className="font-display text-3xl sm:text-4xl md:text-5xl font-bold text-white leading-tight mb-4">
-            Weekend Getaway From Bangalore 2025:<br className="hidden sm:block" /> A Complete 2-Day Guide
+            Weekend Getaway From Bangalore:<br className="hidden sm:block" /> A Complete 2-Day Guide
           </h1>
           <div className="flex flex-wrap items-center gap-x-4 gap-y-1 text-sm text-white/80">
             <Link href="/about" className="font-medium text-white hover:underline transition-colors">By Radha K, Virama Farm Stay</Link>

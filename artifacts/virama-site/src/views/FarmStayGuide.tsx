@@ -31,6 +31,25 @@ const FACTS = [
   ["Direct booking", "+91 9886-523-779 · WhatsApp"],
 ];
 
+// Drive times from the parts of Bangalore most guests come from.
+// TODO(Anil): fill in real times from guests or your own drives (e.g. "1 hr 30 min",
+// with the time of day). Rows left as null are not shown on the page, so nothing
+// unverified goes live. Do not guess these: Google rewards first-hand detail and
+// punishes invented facts.
+const DRIVE_TIMES: { from: string; weekday: string | null; fridayEvening: string | null }[] = [
+  { from: "Whitefield", weekday: null, fridayEvening: null },
+  { from: "Electronic City", weekday: null, fridayEvening: null },
+  { from: "Hebbal / Airport side", weekday: null, fridayEvening: null },
+  { from: "Koramangala / HSR", weekday: null, fridayEvening: null },
+  { from: "Rajajinagar / Vijayanagar", weekday: null, fridayEvening: null },
+];
+const DRIVE_TIMES_FILLED = DRIVE_TIMES.filter((d) => d.weekday || d.fridayEvening);
+
+// TODO(Anil): one or two sentences in your own words about the drive, e.g. the last
+// stretch of road, where guests usually stop for breakfast, or when to leave on a
+// Friday to beat traffic. Shown under the routes once filled in; empty = hidden.
+const DRIVE_NOTE = "";
+
 const CHECKLIST = [
   {
     num: "1",
@@ -475,6 +494,30 @@ export default function FarmStayGuide() {
                     <p className="text-sm text-muted-foreground">{r.steps}</p>
                   </div>
                 ))}
+                {DRIVE_TIMES_FILLED.length > 0 && (
+                  <div className="p-5 rounded-xl bg-card border border-border overflow-x-auto">
+                    <h3 className="font-semibold text-primary mb-3">Drive time from your part of Bangalore</h3>
+                    <table className="w-full text-sm">
+                      <thead>
+                        <tr className="text-left text-muted-foreground">
+                          <th className="py-1 pr-4 font-medium">From</th>
+                          <th className="py-1 pr-4 font-medium">Weekday</th>
+                          <th className="py-1 font-medium">Friday evening</th>
+                        </tr>
+                      </thead>
+                      <tbody>
+                        {DRIVE_TIMES_FILLED.map((d) => (
+                          <tr key={d.from} className="border-t border-border">
+                            <td className="py-2 pr-4 text-primary">{d.from}</td>
+                            <td className="py-2 pr-4 text-muted-foreground">{d.weekday ?? "—"}</td>
+                            <td className="py-2 text-muted-foreground">{d.fridayEvening ?? "—"}</td>
+                          </tr>
+                        ))}
+                      </tbody>
+                    </table>
+                  </div>
+                )}
+                {DRIVE_NOTE && <p className="text-sm text-muted-foreground">{DRIVE_NOTE}</p>}
                 <div className="p-5 rounded-xl bg-primary/5 border border-primary/20">
                   <h3 className="font-semibold text-primary mb-2">Address & Coordinates</h3>
                   <p className="text-sm text-muted-foreground mb-1">Sy no 5/2, Thorechannohalli, Magadi, Karnataka 562120</p>

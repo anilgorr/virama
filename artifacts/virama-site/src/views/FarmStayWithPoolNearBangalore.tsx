@@ -109,7 +109,7 @@ export default function FarmStayWithPoolNearBangalore() {
             🏊 Private 24hr Pool · 45 km from Bangalore · Whole property yours
           </div>
           <h1 className="text-4xl md:text-5xl lg:text-6xl font-bold mb-4 leading-tight tracking-tight">
-            Farm Stay Near Bangalore<br className="hidden sm:block" /> With a Private Pool
+            A Farm Stay with<br className="hidden sm:block" /> Its Own Private Pool
           </h1>
           <p className="text-lg md:text-xl text-white/85 mb-4 max-w-2xl mx-auto">
             Virama Farm Stay, 45 km from Bangalore — a private 24-hour sand-filtered pool,
